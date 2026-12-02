@@ -1,0 +1,2682 @@
+<!DOCTYPE html>
+<html lang="en"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxNDAwNjU5ODY3MzY1NTY1NjE3NSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzEzNjA2YTM0MjcxODBhMThfaW5kZXguaHRtbC01NzQifSwiZXhwIjoxNzk2MjQ3ODU5LCJpYXQiOjE3OTYyNDQyNTksImFsZyI6IlJTMjU2In0.UZvzX7k7PBTKVePfjiA2xnJraaKJKKDQw9KYE54ngxXaI_5hHnrEDBkMGToA2RffORHwethoJVWqwB1rQdQobGUEoNeBPh25FMTvKolCzfiKBLZIKm8K1LasWAQUE7ss125MLSCistLCE31-fXO_UOQdyecF56U5_JVqP-dzCCeILrUkKcCxhSu486TgJybjY7EHY0QkRyOvOYvSfn7mRddE8jhdc2CCvwrkzHWQI3uIsBQdyR8-Hwg2jOV1Z1rMmZuKpGD46RH-og_v3JY_NkTiCRMKE7ASTgcd4H7EqdihpkQDTLoE0ea3onDnXPJ0sgLEuAyeV_J4jQ9chzYWuw","c_13606a3427180a18_index.html-574")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartCents — Practical Financial Literacy Hub</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --brand-emerald: #064E3B;
+      --brand-emerald-mid: #047857;
+      --brand-emerald-soft: #ECFDF5;
+      --brand-amber: #D97706;
+      --brand-amber-soft: #FFFBEB;
+      --surface-bg: #FAF9F6;
+      --surface-card: #FFFFFF;
+      --ink-main: #18181B;
+      --ink-muted: #52525B;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--surface-bg);
+      color: var(--ink-main);
+    }
+
+    .font-editorial {
+      font-family: 'Fraunces', Georgia, serif;
+    }
+
+    .font-mono-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Custom range sliders */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 6px;
+      border-radius: 999px;
+      background: #E4E4E7;
+      outline: none;
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #064E3B;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(6, 78, 59, 0.35);
+      cursor: pointer;
+      transition: transform 0.15s ease;
+    }
+
+    input[type="range"]::-webkit-slider-thumb:hover {
+      transform: scale(1.12);
+    }
+
+    input[type="range"]::-moz-range-thumb {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: #064E3B;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 6px rgba(6, 78, 59, 0.35);
+      cursor: pointer;
+    }
+
+    .nav-pill.active {
+      background-color: #064E3B;
+      color: #FFFFFF;
+    }
+
+    .card-elevated {
+      background-color: var(--surface-card);
+      border: 1px solid #E4E4E7;
+      box-shadow: 0 4px 20px -4px rgba(24, 24, 27, 0.05);
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0, 0, 0, 0);white-space:nowrap;border-width:0}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.bottom-5{bottom:1.25rem}.left-3\.5{left:0.875rem}.right-5{right:1.25rem}.top-0{top:0px}.top-1\/2{top:50%}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.my-4{margin-top:1rem;margin-bottom:1rem}.mb-1{margin-bottom:0.25rem}.mb-1\.5{margin-bottom:0.375rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-3\.5{margin-bottom:0.875rem}.mb-4{margin-bottom:1rem}.mb-5{margin-bottom:1.25rem}.mb-6{margin-bottom:1.5rem}.mb-7{margin-bottom:1.75rem}.mb-8{margin-bottom:2rem}.mr-1{margin-right:0.25rem}.mt-0\.5{margin-top:0.125rem}.mt-1{margin-top:0.25rem}.mt-1\.5{margin-top:0.375rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.mb-2\.5{margin-bottom:0.625rem}.mr-1\.5{margin-right:0.375rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-10{height:2.5rem}.h-16{height:4rem}.h-2{height:0.5rem}.h-2\.5{height:0.625rem}.h-3{height:0.75rem}.h-4{height:1rem}.h-48{height:12rem}.h-5{height:1.25rem}.h-56{height:14rem}.h-6{height:1.5rem}.h-9{height:2.25rem}.h-full{height:100%}.h-7{height:1.75rem}.max-h-\[340px\]{max-height:340px}.w-10{width:2.5rem}.w-2{width:0.5rem}.w-2\.5{width:0.625rem}.w-3{width:0.75rem}.w-4{width:1rem}.w-48{width:12rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-9{width:2.25rem}.w-full{width:100%}.w-7{width:1.75rem}.min-w-0{min-width:0px}.max-w-2xl{max-width:42rem}.max-w-4xl{max-width:56rem}.max-w-6xl{max-width:72rem}.shrink-0{flex-shrink:0}.-translate-y-1\/2{--tw-translate-y:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.-rotate-90{--tw-rotate:-90deg;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.select-none{-webkit-user-select:none;user-select:none}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-2\.5{gap:0.625rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-3\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.875rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.875rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-2\.5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.625rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.625rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.rounded-md{border-radius:0.375rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-l-4{border-left-width:4px}.border-\[\#064E3B\]{--tw-border-opacity:1;border-color:rgb(6 78 59 / var(--tw-border-opacity, 1))}.border-amber-200{--tw-border-opacity:1;border-color:rgb(253 230 138 / var(--tw-border-opacity, 1))}.border-amber-200\/70{border-color:rgb(253 230 138 / 0.7)}.border-amber-200\/80{border-color:rgb(253 230 138 / 0.8)}.border-amber-300\/70{border-color:rgb(252 211 77 / 0.7)}.border-emerald-200{--tw-border-opacity:1;border-color:rgb(167 243 208 / var(--tw-border-opacity, 1))}.border-emerald-200\/70{border-color:rgb(167 243 208 / 0.7)}.border-emerald-900{--tw-border-opacity:1;border-color:rgb(6 78 59 / var(--tw-border-opacity, 1))}.border-stone-100{--tw-border-opacity:1;border-color:rgb(245 245 244 / var(--tw-border-opacity, 1))}.border-stone-200{--tw-border-opacity:1;border-color:rgb(231 229 228 / var(--tw-border-opacity, 1))}.border-stone-200\/70{border-color:rgb(231 229 228 / 0.7)}.border-stone-200\/90{border-color:rgb(231 229 228 / 0.9)}.border-stone-300{--tw-border-opacity:1;border-color:rgb(214 211 209 / var(--tw-border-opacity, 1))}.border-\[\#D97706\]{--tw-border-opacity:1;border-color:rgb(217 119 6 / var(--tw-border-opacity, 1))}.border-sky-200{--tw-border-opacity:1;border-color:rgb(186 230 253 / var(--tw-border-opacity, 1))}.border-stone-200\/80{border-color:rgb(231 229 228 / 0.8)}.bg-\[\#064E3B\]{--tw-bg-opacity:1;background-color:rgb(6 78 59 / var(--tw-bg-opacity, 1))}.bg-\[\#D97706\]{--tw-bg-opacity:1;background-color:rgb(217 119 6 / var(--tw-bg-opacity, 1))}.bg-\[\#FAF9F6\]{--tw-bg-opacity:1;background-color:rgb(250 249 246 / var(--tw-bg-opacity, 1))}.bg-\[\#FAF9F6\]\/95{background-color:rgb(250 249 246 / 0.95)}.bg-amber-100\/80{background-color:rgb(254 243 199 / 0.8)}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36 / var(--tw-bg-opacity, 1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235 / var(--tw-bg-opacity, 1))}.bg-emerald-50{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.bg-emerald-800{--tw-bg-opacity:1;background-color:rgb(6 95 70 / var(--tw-bg-opacity, 1))}.bg-emerald-900{--tw-bg-opacity:1;background-color:rgb(6 78 59 / var(--tw-bg-opacity, 1))}.bg-sky-600{--tw-bg-opacity:1;background-color:rgb(2 132 199 / var(--tw-bg-opacity, 1))}.bg-stone-100{--tw-bg-opacity:1;background-color:rgb(245 245 244 / var(--tw-bg-opacity, 1))}.bg-stone-200\/70{background-color:rgb(231 229 228 / 0.7)}.bg-stone-200\/80{background-color:rgb(231 229 228 / 0.8)}.bg-stone-50{--tw-bg-opacity:1;background-color:rgb(250 250 249 / var(--tw-bg-opacity, 1))}.bg-stone-800{--tw-bg-opacity:1;background-color:rgb(41 37 36 / var(--tw-bg-opacity, 1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255 / var(--tw-bg-opacity, 1))}.bg-emerald-100\/80{background-color:rgb(209 250 229 / 0.8)}.bg-sky-50{--tw-bg-opacity:1;background-color:rgb(240 249 255 / var(--tw-bg-opacity, 1))}.bg-gradient-to-b{background-image:linear-gradient(to bottom, var(--tw-gradient-stops))}.from-emerald-950\/\[0\.03\]{--tw-gradient-from:rgb(2 44 34 / 0.03) var(--tw-gradient-from-position);--tw-gradient-to:rgb(2 44 34 / 0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from), var(--tw-gradient-to)}.to-\[\#FAF9F6\]{--tw-gradient-to:#FAF9F6 var(--tw-gradient-to-position)}.p-1{padding:0.25rem}.p-3{padding:0.75rem}.p-3\.5{padding:0.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-3\.5{padding-left:0.875rem;padding-right:0.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-8{padding-top:2rem;padding-bottom:2rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.pb-14{padding-bottom:3.5rem}.pb-3\.5{padding-bottom:0.875rem}.pb-4{padding-bottom:1rem}.pl-9{padding-left:2.25rem}.pr-1{padding-right:0.25rem}.pr-4{padding-right:1rem}.pt-10{padding-top:2.5rem}.pt-3{padding-top:0.75rem}.pb-3{padding-bottom:0.75rem}.pt-0\.5{padding-top:0.125rem}.pt-2{padding-top:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-\[1\.08\]{line-height:1.08}.leading-none{line-height:1}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-\[\#064E3B\]{--tw-text-opacity:1;color:rgb(6 78 59 / var(--tw-text-opacity, 1))}.text-\[\#D97706\]{--tw-text-opacity:1;color:rgb(217 119 6 / var(--tw-text-opacity, 1))}.text-amber-800{--tw-text-opacity:1;color:rgb(146 64 14 / var(--tw-text-opacity, 1))}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15 / var(--tw-text-opacity, 1))}.text-amber-950{--tw-text-opacity:1;color:rgb(69 26 3 / var(--tw-text-opacity, 1))}.text-emerald-200{--tw-text-opacity:1;color:rgb(167 243 208 / var(--tw-text-opacity, 1))}.text-emerald-700{--tw-text-opacity:1;color:rgb(4 120 87 / var(--tw-text-opacity, 1))}.text-emerald-800{--tw-text-opacity:1;color:rgb(6 95 70 / var(--tw-text-opacity, 1))}.text-emerald-950{--tw-text-opacity:1;color:rgb(2 44 34 / var(--tw-text-opacity, 1))}.text-sky-700{--tw-text-opacity:1;color:rgb(3 105 161 / var(--tw-text-opacity, 1))}.text-stone-400{--tw-text-opacity:1;color:rgb(168 162 158 / var(--tw-text-opacity, 1))}.text-stone-500{--tw-text-opacity:1;color:rgb(120 113 108 / var(--tw-text-opacity, 1))}.text-stone-600{--tw-text-opacity:1;color:rgb(87 83 78 / var(--tw-text-opacity, 1))}.text-stone-700{--tw-text-opacity:1;color:rgb(68 64 60 / var(--tw-text-opacity, 1))}.text-stone-800{--tw-text-opacity:1;color:rgb(41 37 36 / var(--tw-text-opacity, 1))}.text-stone-900{--tw-text-opacity:1;color:rgb(28 25 23 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-sky-800{--tw-text-opacity:1;color:rgb(7 89 133 / var(--tw-text-opacity, 1))}.underline{-webkit-text-decoration-line:underline;text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-sm{--tw-shadow:0 1px 2px 0 rgb(0 0 0 / 0.05);--tw-shadow-colored:0 1px 2px 0 var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.backdrop-blur-md{--tw-backdrop-blur:blur(12px);-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-300{transition-duration:300ms}.selection\:bg-emerald-900 *::selection{--tw-bg-opacity:1;background-color:rgb(6 78 59 / var(--tw-bg-opacity, 1))}.selection\:text-white *::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.selection\:bg-emerald-900::selection{--tw-bg-opacity:1;background-color:rgb(6 78 59 / var(--tw-bg-opacity, 1))}.selection\:text-white::selection{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.hover\:border-emerald-700\/50:hover{border-color:rgb(4 120 87 / 0.5)}.hover\:border-stone-300:hover{--tw-border-opacity:1;border-color:rgb(214 211 209 / var(--tw-border-opacity, 1))}.hover\:bg-emerald-50:hover{--tw-bg-opacity:1;background-color:rgb(236 253 245 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-800:hover{--tw-bg-opacity:1;background-color:rgb(6 95 70 / var(--tw-bg-opacity, 1))}.hover\:bg-stone-50:hover{--tw-bg-opacity:1;background-color:rgb(250 250 249 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-50\/70:hover{background-color:rgb(236 253 245 / 0.7)}.hover\:bg-rose-50:hover{--tw-bg-opacity:1;background-color:rgb(255 241 242 / var(--tw-bg-opacity, 1))}.hover\:bg-stone-200\/80:hover{background-color:rgb(231 229 228 / 0.8)}.hover\:text-\[\#064E3B\]:hover{--tw-text-opacity:1;color:rgb(6 78 59 / var(--tw-text-opacity, 1))}.hover\:text-stone-950:hover{--tw-text-opacity:1;color:rgb(12 10 9 / var(--tw-text-opacity, 1))}.hover\:text-rose-600:hover{--tw-text-opacity:1;color:rgb(225 29 72 / var(--tw-text-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-2:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000)}.focus\:ring-\[\#064E3B\]:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(6 78 59 / var(--tw-ring-opacity, 1))}.group:hover .group-hover\:bg-emerald-800{--tw-bg-opacity:1;background-color:rgb(6 95 70 / var(--tw-bg-opacity, 1))}@media (min-width: 640px){.sm\:col-span-2{grid-column:span 2 / span 2}.sm\:col-span-3{grid-column:span 3 / span 3}.sm\:col-span-5{grid-column:span 5 / span 5}.sm\:inline{display:inline}.sm\:hidden{display:none}.sm\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:flex-row{flex-direction:row}.sm\:p-8{padding:2rem}.sm\:p-6{padding:1.5rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-16{padding-top:4rem;padding-bottom:4rem}.sm\:pb-16{padding-bottom:4rem}.sm\:pt-14{padding-top:3.5rem}.sm\:text-right{text-align:right}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:flex-row{flex-direction:row}.md\:items-end{align-items:flex-end}}@media (min-width: 1024px){.lg\:col-span-5{grid-column:span 5 / span 5}.lg\:col-span-7{grid-column:span 7 / span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12, minmax(0, 1fr))}.lg\:grid-cols-5{grid-template-columns:repeat(5, minmax(0, 1fr))}.lg\:flex-col{flex-direction:column}.lg\:gap-10{gap:2.5rem}.lg\:gap-8{gap:2rem}.lg\:text-\[3\.35rem\]{font-size:3.35rem}}</style></head>
+<body class="antialiased selection:bg-emerald-900 selection:text-white">
+
+  <!-- Sticky Navigation Header -->
+  <header class="sticky top-0 z-40 bg-[#FAF9F6]/95 backdrop-blur-md border-b border-stone-200/90">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Brand Identity -->
+      <a href="#top" class="flex items-center gap-2.5 group shrink-0">
+        <div class="w-9 h-9 rounded-xl bg-[#064E3B] text-white flex items-center justify-center shadow-xs group-hover:bg-emerald-800 transition">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"></path>
+          </svg>
+        </div>
+        <div>
+          <span class="font-editorial text-xl font-bold tracking-tight text-[#064E3B] block leading-none">SmartCents</span>
+          <span class="text-[11px] font-medium text-stone-500 tracking-wide uppercase">Money Mastery Hub</span>
+        </div>
+      </a>
+
+      <!-- Section Jump Links -->
+      <nav aria-label="Primary sections" class="hidden md:flex items-center gap-1 bg-stone-200/70 p-1 rounded-xl">
+        <a href="#pillars" class="nav-pill px-3 py-1.5 rounded-lg text-xs font-semibold text-stone-700 hover:text-stone-950 transition">5 Pillars</a>
+        <a href="#budgeter" class="nav-pill px-3 py-1.5 rounded-lg text-xs font-semibold text-stone-700 hover:text-stone-950 transition">50/30/20 Budgeter</a>
+        <a href="#compound" class="nav-pill px-3 py-1.5 rounded-lg text-xs font-semibold text-stone-700 hover:text-stone-950 transition">Compound Growth</a>
+        <a href="#curriculum" class="nav-pill px-3 py-1.5 rounded-lg text-xs font-semibold text-stone-700 hover:text-stone-950 transition">Money Guides</a>
+        <a href="#quiz" class="nav-pill px-3 py-1.5 rounded-lg text-xs font-semibold text-stone-700 hover:text-stone-950 transition">Readiness Quiz</a>
+      </nav>
+
+      <!-- Standalone HTML Export Button -->
+      <div class="flex items-center gap-2">
+        <button id="downloadHtmlBtn" type="button" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl text-xs font-semibold bg-[#064E3B] hover:bg-emerald-800 text-white shadow-xs transition cursor-pointer" title="Download this complete website as a single HTML file">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V3"></path>
+          </svg>
+          <span class="hidden sm:inline">Download HTML</span>
+          <span class="sm:hidden">Save</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Horizontal Scroll Nav -->
+    <div class="md:hidden border-t border-stone-200/70 px-4 py-2 overflow-x-auto flex items-center gap-2 no-scrollbar bg-[#FAF9F6]">
+      <a href="#pillars" class="shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-stone-200/80 text-stone-800">5 Pillars</a>
+      <a href="#budgeter" class="shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-stone-200/80 text-stone-800">50/30/20 Budgeter</a>
+      <a href="#compound" class="shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-stone-200/80 text-stone-800">Compound Growth</a>
+      <a href="#curriculum" class="shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-stone-200/80 text-stone-800">Money Guides</a>
+      <a href="#quiz" class="shrink-0 px-3 py-1 rounded-full text-xs font-semibold bg-stone-200/80 text-stone-800">Readiness Quiz</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="relative overflow-hidden border-b border-stone-200 bg-gradient-to-b from-emerald-950/[0.03] to-[#FAF9F6] pt-10 pb-14 sm:pt-14 sm:pb-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100/80 border border-amber-300/70 text-amber-900 text-xs font-semibold mb-4">
+            <span class="w-2 h-2 rounded-full bg-[#D97706]"></span>
+            <span>Plain-English Personal Finance Toolkit</span>
+          </div>
+          <h1 class="font-editorial text-4xl sm:text-5xl lg:text-[3.35rem] font-bold text-[#064E3B] tracking-tight leading-[1.08] mb-4">
+            Tell your money where to go, instead of wondering where it went.
+          </h1>
+          <p class="text-base sm:text-lg text-stone-600 leading-relaxed max-w-2xl mb-7">
+            Managing money isn’t about complex math or skipping every coffee—it’s about building simple systems. Plan a real monthly budget, test how compound interest grows your savings, and master credit before debt masters you.
+          </p>
+          <div class="flex flex-wrap items-center gap-3">
+            <a href="#budgeter" class="px-5 py-3 rounded-xl bg-[#064E3B] hover:bg-emerald-800 text-white text-sm font-semibold shadow-sm transition">
+              Build Your 50/30/20 Budget
+            </a>
+            <a href="#compound" class="px-5 py-3 rounded-xl bg-white hover:bg-stone-50 text-stone-900 border border-stone-300 text-sm font-semibold transition">
+              Simulate Wealth Growth
+            </a>
+          </div>
+        </div>
+
+        <!-- Golden Rules Quick Reference Card -->
+        <div class="lg:col-span-5">
+          <div class="card-elevated rounded-2xl p-6 bg-white relative">
+            <div class="flex items-center justify-between border-b border-stone-200 pb-3.5 mb-4">
+              <span class="text-xs font-bold uppercase tracking-wider text-[#064E3B]">The 4 Golden Rules of Money</span>
+              <span class="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200">Daily Habits</span>
+            </div>
+            <ul class="space-y-3.5 text-sm">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-emerald-900 text-white font-mono-num text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+                <div>
+                  <strong class="text-stone-900 block">Pay Yourself First</strong>
+                  <span class="text-stone-600 text-xs leading-relaxed">Automate savings on payday before spending on non-essentials.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-emerald-800 text-white font-mono-num text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+                <div>
+                  <strong class="text-stone-900 block">Never Carry a Credit Card Balance</strong>
+                  <span class="text-stone-600 text-xs leading-relaxed">20%+ interest erases investment gains. Pay the full statement monthly.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-[#D97706] text-white font-mono-num text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+                <div>
+                  <strong class="text-stone-900 block">Protect Against Emergencies</strong>
+                  <span class="text-stone-600 text-xs leading-relaxed">Keep 3–6 months of core expenses in a High-Yield Savings Account.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-lg bg-stone-800 text-white font-mono-num text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">4</span>
+                <div>
+                  <strong class="text-stone-900 block">Time Beats Timing</strong>
+                  <span class="text-stone-600 text-xs leading-relaxed">Consistent monthly investing beats trying to guess stock market highs and lows.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 1: The 5 Core Pillars of Money Management -->
+  <section id="pillars" class="py-12 sm:py-16 max-w-6xl mx-auto px-4 sm:px-6">
+    <div class="mb-8">
+      <span class="text-xs font-bold uppercase tracking-widest text-[#D97706]">Foundation</span>
+      <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-[#064E3B] mt-1">The 5 Core Pillars of Personal Finance</h2>
+      <p class="text-sm sm:text-base text-stone-600 mt-1.5 max-w-2xl">
+        Every healthy financial life rests on five interconnected skills. Click any pillar to see your immediate action step.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+      <!-- Pillar 1 -->
+      <div class="card-elevated rounded-2xl p-5 flex flex-col justify-between hover:border-emerald-700/50 transition">
+        <div>
+          <div class="w-10 h-10 rounded-xl bg-emerald-50 text-[#064E3B] flex items-center justify-center mb-3.5 border border-emerald-200/70">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="6" width="20" height="12" rx="2"></rect>
+              <circle cx="12" cy="12" r="2"></circle>
+              <path d="M6 12h.01M18 12h.01"></path>
+            </svg>
+          </div>
+          <h3 class="font-bold text-base text-stone-900">1. Earning &amp; Paychecks</h3>
+          <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">
+            Understand gross pay vs. take-home net pay, income taxes, and employer benefits before committing to fixed bills.
+          </p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] font-semibold text-[#064E3B]">
+          Goal: Base bills on Net Pay only
+        </div>
+      </div>
+
+      <!-- Pillar 2 -->
+      <div class="card-elevated rounded-2xl p-5 flex flex-col justify-between hover:border-emerald-700/50 transition">
+        <div>
+          <div class="w-10 h-10 rounded-xl bg-amber-50 text-[#D97706] flex items-center justify-center mb-3.5 border border-amber-200/70">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 12a9 9 0 11-9-9c2.52 0 4.93 1 6.74 2.74L21 8"></path>
+              <path d="M21 3v5h-5"></path>
+            </svg>
+          </div>
+          <h3 class="font-bold text-base text-stone-900">2. Intentional Budgeting</h3>
+          <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">
+            Use the 50/30/20 framework to balance housing &amp; groceries, guilt-free fun, and future savings.
+          </p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] font-semibold text-[#D97706]">
+          Goal: Give every dollar a job
+        </div>
+      </div>
+
+      <!-- Pillar 3 -->
+      <div class="card-elevated rounded-2xl p-5 flex flex-col justify-between hover:border-emerald-700/50 transition">
+        <div>
+          <div class="w-10 h-10 rounded-xl bg-emerald-50 text-[#064E3B] flex items-center justify-center mb-3.5 border border-emerald-200/70">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h3 class="font-bold text-base text-stone-900">3. Emergency Buffer</h3>
+          <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">
+            Build a dedicated cash safety net so a car repair or sudden job loss never forces you onto high-interest credit cards.
+          </p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] font-semibold text-[#064E3B]">
+          Goal: Start with $1,000 → 3+ months
+        </div>
+      </div>
+
+      <!-- Pillar 4 -->
+      <div class="card-elevated rounded-2xl p-5 flex flex-col justify-between hover:border-emerald-700/50 transition">
+        <div>
+          <div class="w-10 h-10 rounded-xl bg-amber-50 text-[#D97706] flex items-center justify-center mb-3.5 border border-amber-200/70">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+              <polyline points="16 7 22 7 22 13"></polyline>
+            </svg>
+          </div>
+          <h3 class="font-bold text-base text-stone-900">4. Compound Investing</h3>
+          <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">
+            Cash loses value to inflation over time. Low-cost diversified index funds let your money earn returns on its returns.
+          </p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] font-semibold text-[#D97706]">
+          Goal: Invest automatically monthly
+        </div>
+      </div>
+
+      <!-- Pillar 5 -->
+      <div class="card-elevated rounded-2xl p-5 flex flex-col justify-between hover:border-emerald-700/50 transition">
+        <div>
+          <div class="w-10 h-10 rounded-xl bg-emerald-50 text-[#064E3B] flex items-center justify-center mb-3.5 border border-emerald-200/70">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="5" width="20" height="14" rx="2"></rect>
+              <line x1="2" y1="10" x2="22" y2="10"></line>
+            </svg>
+          </div>
+          <h3 class="font-bold text-base text-stone-900">5. Smart Credit &amp; Debt</h3>
+          <p class="text-xs text-stone-600 mt-1.5 leading-relaxed">
+            Use credit cards like debit cards—keep utilization under 30% and pay in full to build an 760+ credit score for free.
+          </p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-stone-100 text-[11px] font-semibold text-[#064E3B]">
+          Goal: 0% interest paid on cards
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 2: Interactive 50/30/20 Budget Planner & Expense Tracker -->
+  <section id="budgeter" class="py-12 sm:py-16 border-t border-stone-200 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#D97706]">Interactive Tool 01</span>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-[#064E3B] mt-1">50/30/20 Budget Planner &amp; Expense Tracker</h2>
+          <p class="text-sm sm:text-base text-stone-600 mt-1 max-w-2xl">
+            Enter your monthly after-tax (take-home) income and track real or sample expenses to see how closely your spending aligns with the 50/30/20 rule.
+          </p>
+        </div>
+
+        <!-- Income Presets -->
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-xs font-semibold text-stone-500 mr-1">Quick Presets:</span>
+          <button type="button" data-income="1200" class="income-preset-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-100 hover:bg-emerald-50 hover:text-[#064E3B] border border-stone-200 transition cursor-pointer">
+            Student ($1,200)
+          </button>
+          <button type="button" data-income="3500" class="income-preset-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-900 text-white border border-emerald-900 transition cursor-pointer">
+            Entry-Level ($3,500)
+          </button>
+          <button type="button" data-income="5500" class="income-preset-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-100 hover:bg-emerald-50 hover:text-[#064E3B] border border-stone-200 transition cursor-pointer">
+            Household ($5,500)
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Left Column: Income & Donut Summary (5 cols) -->
+        <div class="lg:col-span-5 card-elevated rounded-2xl p-6 bg-[#FAF9F6] flex flex-col justify-between">
+          <div>
+            <label for="monthlyIncomeInput" class="block text-xs font-bold uppercase tracking-wider text-stone-700 mb-2">
+              Monthly After-Tax Take-Home Pay ($)
+            </label>
+            <div class="relative mb-6">
+              <span class="absolute left-3.5 top-1/2 -translate-y-1/2 font-mono-num text-lg font-bold text-stone-500">$</span>
+              <input id="monthlyIncomeInput" type="number" min="0" step="50" value="3500" class="w-full pl-9 pr-4 py-3 rounded-xl bg-white border border-stone-300 font-mono-num text-xl font-bold text-[#064E3B] focus:outline-none focus:ring-2 focus:ring-[#064E3B]">
+            </div>
+
+            <!-- Interactive SVG Donut Chart -->
+            <div class="flex flex-col sm:flex-row lg:flex-col items-center gap-6 my-4">
+              <div class="relative w-48 h-48 shrink-0">
+                <svg id="budgetDonutSvg" viewBox="0 0 120 120" class="w-full h-full -rotate-90">
+                  <circle cx="60" cy="60" r="46" fill="transparent" stroke="#E4E4E7" stroke-width="14"></circle>
+                  <circle id="donutNeeds" cx="60" cy="60" r="46" fill="transparent" stroke="#064E3B" stroke-width="14" stroke-dasharray="136.25699999999998 289.03" stroke-dashoffset="0" class="transition-all duration-300"></circle>
+                  <circle id="donutWants" cx="60" cy="60" r="46" fill="transparent" stroke="#D97706" stroke-width="14" stroke-dasharray="47.89639999999999 289.03" stroke-dashoffset="-136.25699999999998" class="transition-all duration-300"></circle>
+                  <circle id="donutSavings" cx="60" cy="60" r="46" fill="transparent" stroke="#0284C7" stroke-width="14" stroke-dasharray="53.677 289.03" stroke-dashoffset="-184.15339999999998" class="transition-all duration-300"></circle>
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center text-center pointer-events-none">
+                  <span class="text-[11px] font-semibold uppercase tracking-wider text-stone-500">Unallocated</span>
+                  <span id="unallocatedLabel" class="font-mono-num text-lg font-bold text-[#064E3B]">$620</span>
+                </div>
+              </div>
+
+              <!-- 3 Target Buckets -->
+              <div class="w-full space-y-3">
+                <!-- Needs -->
+                <div class="bg-white p-3.5 rounded-xl border border-stone-200">
+                  <div class="flex items-center justify-between text-xs font-bold mb-1">
+                    <span class="flex items-center gap-2 text-[#064E3B]">
+                      <span class="w-2.5 h-2.5 rounded-full bg-[#064E3B]"></span>
+                      Needs (Target 50%)
+                    </span>
+                    <span class="font-mono-num text-stone-800">
+                      <span id="needsActual">$1,650</span> / <span id="needsTarget" class="text-stone-500">$1,750</span>
+                    </span>
+                  </div>
+                  <div class="w-full h-2 bg-stone-100 rounded-full overflow-hidden">
+                    <div id="needsBar" class="h-full rounded-full transition-all duration-300 bg-[#064E3B]" style="width: 94.2857%;"></div>
+                  </div>
+                  <p id="needsFeedback" class="text-[11px] text-emerald-700 font-medium mt-1">$100 under your 50% Needs cap</p>
+                </div>
+
+                <!-- Wants -->
+                <div class="bg-white p-3.5 rounded-xl border border-stone-200">
+                  <div class="flex items-center justify-between text-xs font-bold mb-1">
+                    <span class="flex items-center gap-2 text-[#D97706]">
+                      <span class="w-2.5 h-2.5 rounded-full bg-[#D97706]"></span>
+                      Wants (Target 30%)
+                    </span>
+                    <span class="font-mono-num text-stone-800">
+                      <span id="wantsActual">$580</span> / <span id="wantsTarget" class="text-stone-500">$1,050</span>
+                    </span>
+                  </div>
+                  <div class="w-full h-2 bg-stone-100 rounded-full overflow-hidden">
+                    <div id="wantsBar" class="h-full rounded-full transition-all duration-300 bg-[#D97706]" style="width: 55.2381%;"></div>
+                  </div>
+                  <p id="wantsFeedback" class="text-[11px] text-stone-600 font-medium mt-1">$470 remaining in your guilt-free Wants budget</p>
+                </div>
+
+                <!-- Savings & Debt -->
+                <div class="bg-white p-3.5 rounded-xl border border-stone-200">
+                  <div class="flex items-center justify-between text-xs font-bold mb-1">
+                    <span class="flex items-center gap-2 text-sky-700">
+                      <span class="w-2.5 h-2.5 rounded-full bg-sky-600"></span>
+                      Savings &amp; Debt (Min 20%)
+                    </span>
+                    <span class="font-mono-num text-stone-800">
+                      <span id="savingsActual">$650</span> / <span id="savingsTarget" class="text-stone-500">$700</span>
+                    </span>
+                  </div>
+                  <div class="w-full h-2 bg-stone-100 rounded-full overflow-hidden">
+                    <div id="savingsBar" class="h-full bg-sky-600 rounded-full transition-all duration-300" style="width: 92.8571%;"></div>
+                  </div>
+                  <p id="savingsFeedback" class="text-[11px] text-sky-700 font-medium mt-1">$50 below your 20% savings target</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Interactive Expense Line-Item Logger (7 cols) -->
+        <div class="lg:col-span-7 card-elevated rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-stone-200 mb-4">
+              <div>
+                <h3 class="font-bold text-lg text-stone-900">Monthly Expense &amp; Savings Line Items</h3>
+                <p class="text-xs text-stone-500">Add, edit, or remove items to test real-life trade-offs.</p>
+              </div>
+              <button id="resetBudgetItemsBtn" type="button" class="text-xs font-semibold text-stone-600 hover:text-[#064E3B] underline cursor-pointer">
+                Reset Sample Items
+              </button>
+            </div>
+
+            <!-- Add New Expense Form -->
+            <form id="addExpenseForm" class="grid grid-cols-1 sm:grid-cols-12 gap-2.5 mb-5 bg-stone-50 p-3 rounded-xl border border-stone-200">
+              <div class="sm:col-span-5">
+                <label for="expenseNameInput" class="sr-only">Expense description</label>
+                <input id="expenseNameInput" type="text" placeholder="e.g., Groceries, Gym, ETF..." required="" class="w-full px-3 py-2 rounded-lg bg-white border border-stone-300 text-sm focus:outline-none focus:ring-2 focus:ring-[#064E3B]">
+              </div>
+              <div class="sm:col-span-3">
+                <label for="expenseCategoryInput" class="sr-only">Category</label>
+                <select id="expenseCategoryInput" class="w-full px-3 py-2 rounded-lg bg-white border border-stone-300 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-[#064E3B]">
+                  <option value="needs">Needs (50%)</option>
+                  <option value="wants">Wants (30%)</option>
+                  <option value="savings">Savings (20%)</option>
+                </select>
+              </div>
+              <div class="sm:col-span-2">
+                <label for="expenseAmountInput" class="sr-only">Amount ($)</label>
+                <input id="expenseAmountInput" type="number" min="1" step="1" placeholder="$ Amount" required="" class="w-full px-3 py-2 rounded-lg bg-white border border-stone-300 font-mono-num text-sm focus:outline-none focus:ring-2 focus:ring-[#064E3B]">
+              </div>
+              <div class="sm:col-span-2">
+                <button type="submit" class="w-full h-full py-2 px-3 rounded-lg bg-[#064E3B] hover:bg-emerald-800 text-white text-xs font-semibold transition cursor-pointer">
+                  + Add
+                </button>
+              </div>
+            </form>
+
+            <!-- Expense Items List -->
+            <div id="expenseListContainer" class="space-y-2 max-h-[340px] overflow-y-auto pr-1">
+              <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white border border-stone-200 hover:border-stone-300 transition">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold border shrink-0 bg-emerald-50 text-[#064E3B] border-emerald-200">Needs</span>
+                  <span class="text-sm font-medium text-stone-900 truncate">Rent / Housing</span>
+                </div>
+                <div class="flex items-center gap-3 shrink-0">
+                  <span class="font-mono-num text-sm font-bold text-stone-900">$1,150</span>
+                  <button type="button" data-remove-id="1" class="w-7 h-7 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 flex items-center justify-center transition cursor-pointer" aria-label="Remove Rent / Housing" title="Remove item">
+                    ✕
+                  </button>
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white border border-stone-200 hover:border-stone-300 transition">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold border shrink-0 bg-emerald-50 text-[#064E3B] border-emerald-200">Needs</span>
+                  <span class="text-sm font-medium text-stone-900 truncate">Groceries &amp; Household</span>
+                </div>
+                <div class="flex items-center gap-3 shrink-0">
+                  <span class="font-mono-num text-sm font-bold text-stone-900">$340</span>
+                  <button type="button" data-remove-id="2" class="w-7 h-7 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 flex items-center justify-center transition cursor-pointer" aria-label="Remove Groceries &amp; Household" title="Remove item">
+                    ✕
+                  </button>
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white border border-stone-200 hover:border-stone-300 transition">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold border shrink-0 bg-emerald-50 text-[#064E3B] border-emerald-200">Needs</span>
+                  <span class="text-sm font-medium text-stone-900 truncate">Utilities, Phone &amp; Transit</span>
+                </div>
+                <div class="flex items-center gap-3 shrink-0">
+                  <span class="font-mono-num text-sm font-bold text-stone-900">$160</span>
+                  <button type="button" data-remove-id="3" class="w-7 h-7 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 flex items-center justify-center transition cursor-pointer" aria-label="Remove Utilities, Phone &amp; Transit" title="Remove item">
+                    ✕
+                  </button>
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white border border-stone-200 hover:border-stone-300 transition">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold border shrink-0 bg-amber-50 text-amber-900 border-amber-200">Wants</span>
+                  <span class="text-sm font-medium text-stone-900 truncate">Dining Out &amp; Coffee</span>
+                </div>
+                <div class="flex items-center gap-3 shrink-0">
+                  <span class="font-mono-num text-sm font-bold text-stone-900">$240</span>
+                  <button type="button" data-remove-id="4" class="w-7 h-7 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 flex items-center justify-center transition cursor-pointer" aria-label="Remove Dining Out &amp; Coffee" title="Remove item">
+                    ✕
+                  </button>
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white border border-stone-200 hover:border-stone-300 transition">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold border shrink-0 bg-amber-50 text-amber-900 border-amber-200">Wants</span>
+                  <span class="text-sm font-medium text-stone-900 truncate">Streaming, Gym &amp; Hobbies</span>
+                </div>
+                <div class="flex items-center gap-3 shrink-0">
+                  <span class="font-mono-num text-sm font-bold text-stone-900">$180</span>
+                  <button type="button" data-remove-id="5" class="w-7 h-7 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 flex items-center justify-center transition cursor-pointer" aria-label="Remove Streaming, Gym &amp; Hobbies" title="Remove item">
+                    ✕
+                  </button>
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white border border-stone-200 hover:border-stone-300 transition">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold border shrink-0 bg-amber-50 text-amber-900 border-amber-200">Wants</span>
+                  <span class="text-sm font-medium text-stone-900 truncate">Shopping &amp; Weekend Fun</span>
+                </div>
+                <div class="flex items-center gap-3 shrink-0">
+                  <span class="font-mono-num text-sm font-bold text-stone-900">$160</span>
+                  <button type="button" data-remove-id="6" class="w-7 h-7 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 flex items-center justify-center transition cursor-pointer" aria-label="Remove Shopping &amp; Weekend Fun" title="Remove item">
+                    ✕
+                  </button>
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white border border-stone-200 hover:border-stone-300 transition">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold border shrink-0 bg-sky-50 text-sky-800 border-sky-200">Savings</span>
+                  <span class="text-sm font-medium text-stone-900 truncate">High-Yield Emergency Fund</span>
+                </div>
+                <div class="flex items-center gap-3 shrink-0">
+                  <span class="font-mono-num text-sm font-bold text-stone-900">$350</span>
+                  <button type="button" data-remove-id="7" class="w-7 h-7 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 flex items-center justify-center transition cursor-pointer" aria-label="Remove High-Yield Emergency Fund" title="Remove item">
+                    ✕
+                  </button>
+                </div>
+              </div>
+              <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white border border-stone-200 hover:border-stone-300 transition">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold border shrink-0 bg-sky-50 text-sky-800 border-sky-200">Savings</span>
+                  <span class="text-sm font-medium text-stone-900 truncate">Index Fund / Retirement ETF</span>
+                </div>
+                <div class="flex items-center gap-3 shrink-0">
+                  <span class="font-mono-num text-sm font-bold text-stone-900">$300</span>
+                  <button type="button" data-remove-id="8" class="w-7 h-7 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 flex items-center justify-center transition cursor-pointer" aria-label="Remove Index Fund / Retirement ETF" title="Remove item">
+                    ✕
+                  </button>
+                </div>
+              </div></div>
+          </div>
+
+          <!-- Budget Coach Banner -->
+          <div id="budgetCoachBanner" class="mt-5 p-4 rounded-xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-950 flex items-start gap-3">
+            <span class="text-base leading-none mt-0.5">💡</span>
+            <p id="budgetCoachText" class="leading-relaxed"><strong>Next smart move:</strong> You have <strong>$620</strong> unallocated. Shifting <strong>$50</strong> into your Savings category will put you right on track for the 20% benchmark.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 3: Compound Interest & Savings Goal Visualizer -->
+  <section id="compound" class="py-12 sm:py-16 border-t border-stone-200 bg-[#FAF9F6]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-[#D97706]">Interactive Tool 02</span>
+          <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-[#064E3B] mt-1">Compound Growth &amp; Savings Visualizer</h2>
+          <p class="text-sm sm:text-base text-stone-600 mt-1 max-w-2xl">
+            See why starting early beats saving larger amounts later. Adjust your monthly habit and rate of return to watch compound interest snowball.
+          </p>
+        </div>
+
+        <!-- Return Rate Presets -->
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-xs font-semibold text-stone-500 mr-1">Account Type:</span>
+          <button type="button" data-rate="4.5" class="rate-preset-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white hover:bg-emerald-50 border border-stone-300 transition cursor-pointer">
+            High-Yield Savings (4.5%)
+          </button>
+          <button type="button" data-rate="8" class="rate-preset-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#064E3B] text-white border border-[#064E3B] transition cursor-pointer">
+            Broad Index Fund (8.0%)
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Sliders Control Panel (5 cols) -->
+        <div class="lg:col-span-5 card-elevated rounded-2xl p-6 space-y-5">
+          <!-- Initial Deposit -->
+          <div>
+            <div class="flex justify-between items-center mb-1.5">
+              <label for="initialDepositSlider" class="text-xs font-bold uppercase tracking-wider text-stone-700">Initial Starting Amount</label>
+              <span id="initialDepositVal" class="font-mono-num text-sm font-bold text-[#064E3B]">$1,000</span>
+            </div>
+            <input id="initialDepositSlider" type="range" min="0" max="25000" step="250" value="1000" class="w-full">
+            <div class="flex justify-between text-[11px] text-stone-400 font-mono-num mt-1">
+              <span>$0</span>
+              <span>$25,000</span>
+            </div>
+          </div>
+
+          <!-- Monthly Contribution -->
+          <div>
+            <div class="flex justify-between items-center mb-1.5">
+              <label for="monthlyContribSlider" class="text-xs font-bold uppercase tracking-wider text-stone-700">Monthly Contribution</label>
+              <span id="monthlyContribVal" class="font-mono-num text-sm font-bold text-[#064E3B]">$300 / mo</span>
+            </div>
+            <input id="monthlyContribSlider" type="range" min="25" max="2500" step="25" value="300" class="w-full">
+            <div class="flex justify-between text-[11px] text-stone-400 font-mono-num mt-1">
+              <span>$25</span>
+              <span>$2,500</span>
+            </div>
+          </div>
+
+          <!-- Annual Return Rate -->
+          <div>
+            <div class="flex justify-between items-center mb-1.5">
+              <label for="annualRateSlider" class="text-xs font-bold uppercase tracking-wider text-stone-700">Estimated Annual Return</label>
+              <span id="annualRateVal" class="font-mono-num text-sm font-bold text-[#D97706]">8.0%</span>
+            </div>
+            <input id="annualRateSlider" type="range" min="1" max="12" step="0.5" value="8" class="w-full">
+            <div class="flex justify-between text-[11px] text-stone-400 font-mono-num mt-1">
+              <span>1% (Checking)</span>
+              <span>8% (Market Avg)</span>
+              <span>12%</span>
+            </div>
+          </div>
+
+          <!-- Years to Grow -->
+          <div>
+            <div class="flex justify-between items-center mb-1.5">
+              <label for="yearsGrowSlider" class="text-xs font-bold uppercase tracking-wider text-stone-700">Time Horizon (Years)</label>
+              <span id="yearsGrowVal" class="font-mono-num text-sm font-bold text-[#064E3B]">25 Years</span>
+            </div>
+            <input id="yearsGrowSlider" type="range" min="1" max="40" step="1" value="25" class="w-full">
+            <div class="flex justify-between text-[11px] text-stone-400 font-mono-num mt-1">
+              <span>1 yr</span>
+              <span>20 yrs</span>
+              <span>40 yrs</span>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-amber-50 border border-amber-200/80 text-xs text-amber-950 leading-relaxed">
+            <strong>Rule of 72 Shortcut:</strong> Divide <span class="font-mono-num font-bold">72</span> by your interest rate to see how many years it takes to double your money. At <span id="rule72Rate" class="font-mono-num font-bold">8.0%</span>, your money doubles roughly every <span id="rule72Years" class="font-mono-num font-bold">9.0</span> years!
+          </div>
+        </div>
+
+        <!-- Visual Chart & Output Summary (7 cols) -->
+        <div class="lg:col-span-7 card-elevated rounded-2xl p-6 flex flex-col justify-between">
+          <!-- Big Metric Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-6">
+            <div class="p-4 rounded-xl bg-[#064E3B] text-white">
+              <span class="text-[11px] uppercase tracking-wider text-emerald-200 font-semibold block">Future Total Balance</span>
+              <span id="futureBalanceOut" class="font-mono-num text-xl sm:text-2xl font-bold mt-1 block">$292,648</span>
+            </div>
+            <div class="p-4 rounded-xl bg-stone-100 border border-stone-200">
+              <span class="text-[11px] uppercase tracking-wider text-stone-500 font-semibold block">Your Total Deposits</span>
+              <span id="totalPrincipalOut" class="font-mono-num text-lg sm:text-xl font-bold text-stone-900 mt-1 block">$91,000</span>
+            </div>
+            <div class="p-4 rounded-xl bg-amber-50 border border-amber-200">
+              <span class="text-[11px] uppercase tracking-wider text-amber-800 font-semibold block">Free Compound Growth</span>
+              <span id="totalInterestOut" class="font-mono-num text-lg sm:text-xl font-bold text-[#D97706] mt-1 block">$201,648</span>
+            </div>
+          </div>
+
+          <!-- Responsive Inline SVG Stacked Bar Chart -->
+          <div class="bg-stone-50 border border-stone-200 rounded-xl p-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-3 text-xs">
+              <span class="font-bold text-stone-700">Year-by-Year Wealth Breakdown</span>
+              <div class="flex items-center gap-4">
+                <span class="flex items-center gap-1.5 text-stone-600">
+                  <span class="w-3 h-3 rounded-xs bg-[#064E3B] inline-block"></span>
+                  Your Contributions
+                </span>
+                <span class="flex items-center gap-1.5 text-stone-600">
+                  <span class="w-3 h-3 rounded-xs bg-[#D97706] inline-block"></span>
+                  Compound Interest
+                </span>
+              </div>
+            </div>
+
+            <div class="w-full overflow-x-auto">
+              <svg id="compoundChartSvg" viewBox="0 0 600 230" class="w-full h-56 select-none" role="img" aria-label="Compound interest growth chart">
+            <line x1="56" y1="202" x2="584" y2="202" stroke="#E4E4E7" stroke-dasharray="3 3"></line>
+            <text x="48" y="206" text-anchor="end" font-size="10" fill="#71717A" font-family="JetBrains Mono, monospace">$0</text>
+          
+            <line x1="56" y1="140" x2="584" y2="140" stroke="#E4E4E7" stroke-dasharray="3 3"></line>
+            <text x="48" y="144" text-anchor="end" font-size="10" fill="#71717A" font-family="JetBrains Mono, monospace">$98k</text>
+          
+            <line x1="56" y1="78" x2="584" y2="78" stroke="#E4E4E7" stroke-dasharray="3 3"></line>
+            <text x="48" y="82" text-anchor="end" font-size="10" fill="#71717A" font-family="JetBrains Mono, monospace">$195k</text>
+          
+            <line x1="56" y1="16" x2="584" y2="16" stroke="#E4E4E7" stroke-dasharray="3 3"></line>
+            <text x="48" y="20" text-anchor="end" font-size="10" fill="#71717A" font-family="JetBrains Mono, monospace">$293k</text>
+          
+            <g>
+              <title>Year 1: Total $4,818 (Deposits: $4,600, Growth: $218)</title>
+              <rect x="59.3792" y="199.07635205363982" width="14.361600000000001" height="2.923647946360176" fill="#064E3B" rx="1.5"></rect>
+              <rect x="59.3792" y="198.93781098322006" width="14.361600000000001" height="0.1385410704197665" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+              <text x="66.56" y="222" text-anchor="middle" font-size="10" fill="#52525B" font-family="JetBrains Mono, monospace">Y1</text>
+            
+            <g>
+              <title>Year 2: Total $8,953 (Deposits: $8,200, Growth: $753)</title>
+              <rect x="80.4992" y="196.78827974779273" width="14.361600000000001" height="5.21172025220727" fill="#064E3B" rx="1.5"></rect>
+              <rect x="80.4992" y="196.30978989351053" width="14.361600000000001" height="0.4784898542821896" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 3: Total $13,431 (Deposits: $11,800, Growth: $1,631)</title>
+              <rect x="101.6192" y="194.50020744194563" width="14.361600000000001" height="7.499792558054364" fill="#064E3B" rx="1.5"></rect>
+              <rect x="101.6192" y="193.4636443494754" width="14.361600000000001" height="1.036563092470236" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 4: Total $18,281 (Deposits: $15,400, Growth: $2,881)</title>
+              <rect x="122.7392" y="192.21213513609854" width="14.361600000000001" height="9.78786486390146" fill="#064E3B" rx="1.5"></rect>
+              <rect x="122.7392" y="190.38127012898295" width="14.361600000000001" height="1.8308650071155927" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 5: Total $23,533 (Deposits: $19,000, Growth: $4,533)</title>
+              <rect x="143.85920000000002" y="189.92406283025144" width="14.361600000000001" height="12.075937169748553" fill="#064E3B" rx="1.5"></rect>
+              <rect x="143.85920000000002" y="187.04306036839344" width="14.361600000000001" height="2.881002461858005" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+              <text x="151.04000000000002" y="222" text-anchor="middle" font-size="10" fill="#52525B" font-family="JetBrains Mono, monospace">Y5</text>
+            
+            <g>
+              <title>Year 6: Total $29,221 (Deposits: $22,600, Growth: $6,621)</title>
+              <rect x="164.97920000000002" y="187.63599052440435" width="14.361600000000001" height="14.364009475595648" fill="#064E3B" rx="1.5"></rect>
+              <rect x="164.97920000000002" y="183.42778084405498" width="14.361600000000001" height="4.208209680349363" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 7: Total $35,381 (Deposits: $26,200, Growth: $9,181)</title>
+              <rect x="186.0992" y="185.34791821855725" width="14.361600000000001" height="16.652081781442742" fill="#064E3B" rx="1.5"></rect>
+              <rect x="186.0992" y="179.51243490222515" width="14.361600000000001" height="5.835483316332095" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 8: Total $42,053 (Deposits: $29,800, Growth: $12,253)</title>
+              <rect x="207.2192" y="183.05984591271016" width="14.361600000000001" height="18.940154087289834" fill="#064E3B" rx="1.5"></rect>
+              <rect x="207.2192" y="175.27211717824267" width="14.361600000000001" height="7.787728734467493" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 9: Total $49,278 (Deposits: $33,400, Growth: $15,878)</title>
+              <rect x="228.3392" y="180.77177360686306" width="14.361600000000001" height="21.228226393136932" fill="#064E3B" rx="1.5"></rect>
+              <rect x="228.3392" y="170.6798551744625" width="14.361600000000001" height="10.091918432400576" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 10: Total $57,103 (Deposits: $37,000, Growth: $20,103)</title>
+              <rect x="249.4592" y="178.48370130101597" width="14.361600000000001" height="23.516298698984023" fill="#064E3B" rx="1.5"></rect>
+              <rect x="249.4592" y="165.7064376892377" width="14.361600000000001" height="12.777263611778281" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+              <text x="256.64" y="222" text-anchor="middle" font-size="10" fill="#52525B" font-family="JetBrains Mono, monospace">Y10</text>
+            
+            <g>
+              <title>Year 11: Total $65,578 (Deposits: $40,600, Growth: $24,978)</title>
+              <rect x="270.57920000000007" y="176.19562899516887" width="14.361600000000001" height="25.80437100483112" fill="#064E3B" rx="1.5"></rect>
+              <rect x="270.57920000000007" y="160.3202290055914" width="14.361600000000001" height="15.875399989577488" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 12: Total $74,756 (Deposits: $44,200, Growth: $30,556)</title>
+              <rect x="291.6992000000001" y="173.90755668932178" width="14.361600000000001" height="28.092443310678213" fill="#064E3B" rx="1.5"></rect>
+              <rect x="291.6992000000001" y="154.4869676576401" width="14.361600000000001" height="19.420589031681672" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 13: Total $84,696 (Deposits: $47,800, Growth: $36,896)</title>
+              <rect x="312.8192" y="171.61948438347468" width="14.361600000000001" height="30.380515616525305" fill="#064E3B" rx="1.5"></rect>
+              <rect x="312.8192" y="148.16954849472958" width="14.361600000000001" height="23.449935888745113" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 14: Total $95,460 (Deposits: $51,400, Growth: $44,060)</title>
+              <rect x="333.9392" y="169.3314120776276" width="14.361600000000001" height="32.6685879223724" fill="#064E3B" rx="1.5"></rect>
+              <rect x="333.9392" y="141.32778665700116" width="14.361600000000001" height="28.003625420626435" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 15: Total $107,118 (Deposits: $55,000, Growth: $52,118)</title>
+              <rect x="355.05920000000003" y="167.0433397717805" width="14.361600000000001" height="34.9566602282195" fill="#064E3B" rx="1.5"></rect>
+              <rect x="355.05920000000003" y="133.91816196104682" width="14.361600000000001" height="33.12517781073367" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+              <text x="362.24" y="222" text-anchor="middle" font-size="10" fill="#52525B" font-family="JetBrains Mono, monospace">Y15</text>
+            
+            <g>
+              <title>Year 16: Total $119,744 (Deposits: $58,600, Growth: $61,144)</title>
+              <rect x="376.17920000000004" y="164.7552674659334" width="14.361600000000001" height="37.244732534066586" fill="#064E3B" rx="1.5"></rect>
+              <rect x="376.17920000000004" y="125.89354206969954" width="14.361600000000001" height="38.861725396233865" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 17: Total $133,418 (Deposits: $62,200, Growth: $71,218)</title>
+              <rect x="397.29920000000004" y="162.4671951600863" width="14.361600000000001" height="39.53280483991369" fill="#064E3B" rx="1.5"></rect>
+              <rect x="397.29920000000004" y="117.20288268505269" width="14.361600000000001" height="45.26431247503361" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 18: Total $148,226 (Deposits: $65,800, Growth: $82,426)</title>
+              <rect x="418.41920000000005" y="160.1791228542392" width="14.361600000000001" height="41.82087714576078" fill="#064E3B" rx="1.5"></rect>
+              <rect x="418.41920000000005" y="107.79090285764809" width="14.361600000000001" height="52.38821999659111" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 19: Total $164,264 (Deposits: $69,400, Growth: $94,864)</title>
+              <rect x="439.53920000000005" y="157.89105054839212" width="14.361600000000001" height="44.10894945160787" fill="#064E3B" rx="1.5"></rect>
+              <rect x="439.53920000000005" y="97.59773334648669" width="14.361600000000001" height="60.293317201905424" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 20: Total $181,633 (Deposits: $73,000, Growth: $108,633)</title>
+              <rect x="460.65920000000006" y="155.60297824254502" width="14.361600000000001" height="46.397021757454965" fill="#064E3B" rx="1.5"></rect>
+              <rect x="460.65920000000006" y="86.55853579309361" width="14.361600000000001" height="69.04444244945141" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+              <text x="467.84000000000003" y="222" text-anchor="middle" font-size="10" fill="#52525B" font-family="JetBrains Mono, monospace">Y20</text>
+            
+            <g>
+              <title>Year 21: Total $200,443 (Deposits: $76,600, Growth: $123,843)</title>
+              <rect x="481.77920000000006" y="153.31490593669793" width="14.361600000000001" height="48.68509406330206" fill="#064E3B" rx="1.5"></rect>
+              <rect x="481.77920000000006" y="74.60309028721814" width="14.361600000000001" height="78.71181564947979" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 22: Total $220,815 (Deposits: $80,200, Growth: $140,615)</title>
+              <rect x="502.89920000000006" y="151.02683363085083" width="14.361600000000001" height="50.97316636914916" fill="#064E3B" rx="1.5"></rect>
+              <rect x="502.89920000000006" y="61.65534870069098" width="14.361600000000001" height="89.37148493015985" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 23: Total $242,878 (Deposits: $83,800, Growth: $159,078)</title>
+              <rect x="524.0192000000001" y="148.73876132500374" width="14.361600000000001" height="53.26123867499625" fill="#064E3B" rx="1.5"></rect>
+              <rect x="524.0192000000001" y="47.63295094821093" width="14.361600000000001" height="101.1058103767928" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 24: Total $266,771 (Deposits: $87,400, Growth: $179,371)</title>
+              <rect x="545.1392" y="146.45068901915667" width="14.361600000000001" height="55.54931098084334" fill="#064E3B" rx="1.5"></rect>
+              <rect x="545.1392" y="32.44670109801635" width="14.361600000000001" height="114.00398792114032" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+            <g>
+              <title>Year 25: Total $292,648 (Deposits: $91,000, Growth: $201,648)</title>
+              <rect x="566.2592" y="144.16261671330955" width="14.361600000000001" height="57.83738328669044" fill="#064E3B" rx="1.5"></rect>
+              <rect x="566.2592" y="16" width="14.361600000000001" height="128.16261671330955" fill="#D97706" rx="1.5"></rect>
+            </g>
+          
+              <text x="573.4399999999999" y="222" text-anchor="middle" font-size="10" fill="#52525B" font-family="JetBrains Mono, monospace">Y25</text>
+            </svg>
+            </div>
+          </div>
+
+          <p id="compoundTakeaway" class="text-xs sm:text-sm text-stone-600 mt-4 leading-relaxed">By staying consistent for <strong>25 years</strong>, <strong class="text-[#D97706]">69%</strong> ($201,648) of your final balance comes from compound growth—not out of your own pocket.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 4: Bite-Sized Financial Literacy Curriculum -->
+  <section id="curriculum" class="py-12 sm:py-16 border-t border-stone-200 bg-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#D97706]">Plain-English Guides</span>
+        <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-[#064E3B] mt-1">Essential Money Playbooks</h2>
+        <p class="text-sm sm:text-base text-stone-600 mt-1 max-w-2xl">
+          Practical rules of thumb, real-world math examples, and action checklists for the financial situations you face in real life.
+        </p>
+      </div>
+
+      <!-- Interactive Topic Tabs -->
+      <div id="guideTabs" class="flex flex-wrap gap-2 mb-6" role="tablist">
+              <button type="button" role="tab" aria-selected="true" data-guide-id="paycheck" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer bg-[#064E3B] text-white shadow-xs">
+                1. Paycheques &amp; Taxes
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-guide-id="emergency" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer bg-stone-100 text-stone-700 hover:bg-stone-200/80">
+                2. Emergency Funds
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-guide-id="credit" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer bg-stone-100 text-stone-700 hover:bg-stone-200/80">
+                3. Credit Cards &amp; Scores
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-guide-id="investing" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer bg-stone-100 text-stone-700 hover:bg-stone-200/80">
+                4. Investing Basics
+              </button>
+              <button type="button" role="tab" aria-selected="false" data-guide-id="habits" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer bg-stone-100 text-stone-700 hover:bg-stone-200/80">
+                5. Smart Spending Habits
+              </button></div>
+
+      <!-- Active Guide Display Card -->
+      <div id="guideContentCard" class="card-elevated rounded-2xl p-6 sm:p-8 bg-[#FAF9F6]">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
+            <div class="lg:col-span-7 space-y-4">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-emerald-100/80 text-[#064E3B] text-xs font-bold uppercase tracking-wider">
+                Earning Smart
+              </span>
+              <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-stone-900 leading-tight">
+                Understanding Your Paycheque: Gross vs. Net Pay
+              </h3>
+              <p class="text-sm sm:text-base text-stone-600 leading-relaxed">
+                When you accept a job offer for $50,000 a year, you do not take home $50,000. Knowing how deductions work prevents you from signing a lease or car loan you cannot afford.
+              </p>
+
+              <!-- Key Rule of Thumb Callout -->
+              <div class="p-4 rounded-xl bg-amber-50 border-l-4 border-[#D97706] text-xs sm:text-sm text-amber-950">
+                <strong class="block uppercase tracking-wider text-[11px] text-[#D97706] mb-1">Key Rule of Thumb</strong>
+                <p class="leading-relaxed">Never calculate your rent or monthly bills using your Gross Salary. Always build your budget from your actual Net Deposit that lands in your bank account.</p>
+              </div>
+
+              <!-- Action Checklist -->
+              <div class="pt-2">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-stone-700 mb-2.5">Your Action Checklist</h4>
+                <ul class="space-y-2">
+                  
+                      <li class="flex items-start gap-2.5 text-xs sm:text-sm text-stone-700">
+                        <span class="w-5 h-5 rounded-full bg-emerald-900 text-white text-[11px] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                        <span>Read every line of your pay stub on your first payday.</span>
+                      </li>
+                      <li class="flex items-start gap-2.5 text-xs sm:text-sm text-stone-700">
+                        <span class="w-5 h-5 rounded-full bg-emerald-900 text-white text-[11px] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                        <span>Check if your employer offers a retirement/RRSP/401(k) match—it is an instant 100% return.</span>
+                      </li>
+                      <li class="flex items-start gap-2.5 text-xs sm:text-sm text-stone-700">
+                        <span class="w-5 h-5 rounded-full bg-emerald-900 text-white text-[11px] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                        <span>Set up automatic split direct deposit if your payroll allows sending 10–20% straight to savings.</span>
+                      </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Real-World Math Example Panel -->
+            <div class="lg:col-span-5 bg-white border border-stone-200 rounded-2xl p-5 sm:p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#064E3B] pb-3 border-b border-stone-200 mb-4">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+                    <line x1="8" y1="6" x2="16" y2="6"></line>
+                    <line x1="8" y1="10" x2="16" y2="10"></line>
+                    <line x1="8" y1="14" x2="12" y2="14"></line>
+                  </svg>
+                  <span>Real-World Paycheque Breakdown ($4,000/mo Gross)</span>
+                </div>
+                <ol class="space-y-3 text-xs sm:text-sm text-stone-700">
+                  
+                      <li class="p-3 rounded-xl bg-stone-50 border border-stone-200/80 leading-relaxed">
+                        <span class="font-mono-num font-bold text-[#064E3B] mr-1.5">01.</span>Gross Monthly Pay: $4,000.00 (your headline salary before deductions)
+                      </li>
+                      <li class="p-3 rounded-xl bg-stone-50 border border-stone-200/80 leading-relaxed">
+                        <span class="font-mono-num font-bold text-[#064E3B] mr-1.5">02.</span>Federal &amp; Provincial/State Income Tax: -$620.00
+                      </li>
+                      <li class="p-3 rounded-xl bg-stone-50 border border-stone-200/80 leading-relaxed">
+                        <span class="font-mono-num font-bold text-[#064E3B] mr-1.5">03.</span>Pension / Social Security &amp; Employment Insurance: -$280.00
+                      </li>
+                      <li class="p-3 rounded-xl bg-stone-50 border border-stone-200/80 leading-relaxed">
+                        <span class="font-mono-num font-bold text-[#064E3B] mr-1.5">04.</span>Actual Net Take-Home Pay: $3,100.00 (this is 100% of your 50/30/20 budget)
+                      </li>
+                </ol>
+              </div>
+            </div>
+          </div>
+        </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Interactive Financial Readiness Quiz -->
+  <section id="quiz" class="py-12 sm:py-16 border-t border-stone-200 bg-[#FAF9F6]">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6">
+      <div class="text-center mb-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#D97706]">Knowledge Check</span>
+        <h2 class="font-editorial text-2xl sm:text-3xl font-bold text-[#064E3B] mt-1">Real-World Money Decision Quiz</h2>
+        <p class="text-sm sm:text-base text-stone-600 mt-1.5">
+          Test your instincts across 6 everyday financial scenarios and see your Money Readiness Score.
+        </p>
+      </div>
+
+      <div class="card-elevated rounded-2xl p-6 sm:p-8 bg-white">
+        <!-- Progress Header -->
+        <div class="flex items-center justify-between text-xs font-bold text-stone-500 uppercase tracking-wider mb-3">
+          <span id="quizProgressLabel">Question 1 of 6</span>
+          <span id="quizScoreLabel" class="text-[#064E3B]">Score: 0 / 6</span>
+        </div>
+        <div class="w-full h-2 bg-stone-100 rounded-full overflow-hidden mb-6">
+          <div id="quizProgressBar" class="h-full bg-[#064E3B] rounded-full transition-all duration-300" style="width: 16.6667%;"></div>
+        </div>
+
+        <!-- Question Container -->
+        <div id="quizBody">
+          <div class="space-y-4">
+            <h3 class="text-base sm:text-lg font-bold text-stone-900 leading-snug">
+              You just landed your first job earning $4,200/month gross, and $3,300/month net after taxes. Which number should you use to plan your 50/30/20 budget?
+            </h3>
+
+            <div class="space-y-2.5">
+              
+                    <button type="button" data-option-idx="0" class="w-full text-left p-4 rounded-xl border text-xs sm:text-sm flex items-start gap-3 transition bg-stone-50 hover:bg-emerald-50/70 border-stone-200 text-stone-800 cursor-pointer">
+                      <span class="w-6 h-6 rounded-lg bg-white border border-current/20 font-mono-num text-xs font-bold flex items-center justify-center shrink-0">
+                        A
+                      </span>
+                      <span class="pt-0.5 leading-relaxed">$4,200/month, because that is your official salary</span>
+                    </button>
+                    <button type="button" data-option-idx="1" class="w-full text-left p-4 rounded-xl border text-xs sm:text-sm flex items-start gap-3 transition bg-stone-50 hover:bg-emerald-50/70 border-stone-200 text-stone-800 cursor-pointer">
+                      <span class="w-6 h-6 rounded-lg bg-white border border-current/20 font-mono-num text-xs font-bold flex items-center justify-center shrink-0">
+                        B
+                      </span>
+                      <span class="pt-0.5 leading-relaxed">$3,300/month, because you can only spend or save actual take-home pay</span>
+                    </button>
+                    <button type="button" data-option-idx="2" class="w-full text-left p-4 rounded-xl border text-xs sm:text-sm flex items-start gap-3 transition bg-stone-50 hover:bg-emerald-50/70 border-stone-200 text-stone-800 cursor-pointer">
+                      <span class="w-6 h-6 rounded-lg bg-white border border-current/20 font-mono-num text-xs font-bold flex items-center justify-center shrink-0">
+                        C
+                      </span>
+                      <span class="pt-0.5 leading-relaxed">The average of both numbers ($3,750/month)</span>
+                    </button>
+            </div>
+
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-stone-200 bg-white py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-500">
+      <div class="flex items-center gap-2">
+        <span class="font-editorial font-bold text-base text-[#064E3B]">SmartCents</span>
+        <span>• Educational Financial Literacy Simulator</span>
+      </div>
+      <p class="text-center sm:text-right">
+        Note: Calculators and scenarios are for educational planning purposes and do not constitute licensed financial advice.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toastMsg" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 bg-[#064E3B] text-white text-xs font-semibold px-4 py-3 rounded-xl shadow-lg">
+    <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+    <span id="toastText">Saved standalone HTML file!</span>
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const fmtCurrency = (num) => {
+        const rounded = Math.round(Number(num) || 0);
+        return (rounded < 0 ? '-$' : '$') + Math.abs(rounded).toLocaleString('en-US');
+      };
+
+      function showToast(message) {
+        const toast = document.getElementById('toastMsg');
+        const text = document.getElementById('toastText');
+        if (!toast || !text) return;
+        text.textContent = message;
+        toast.classList.remove('hidden');
+        toast.classList.add('flex');
+        clearTimeout(window.__toastTimer);
+        window.__toastTimer = setTimeout(() => {
+          toast.classList.add('hidden');
+          toast.classList.remove('flex');
+        }, 3200);
+      }
+
+      // ==========================================
+      // 1. INTERACTIVE 50/30/20 BUDGET PLANNER
+      // ==========================================
+      const defaultBudgetItems = [
+        { id: 1, name: 'Rent / Housing', category: 'needs', amount: 1150 },
+        { id: 2, name: 'Groceries & Household', category: 'needs', amount: 340 },
+        { id: 3, name: 'Utilities, Phone & Transit', category: 'needs', amount: 160 },
+        { id: 4, name: 'Dining Out & Coffee', category: 'wants', amount: 240 },
+        { id: 5, name: 'Streaming, Gym & Hobbies', category: 'wants', amount: 180 },
+        { id: 6, name: 'Shopping & Weekend Fun', category: 'wants', amount: 160 },
+        { id: 7, name: 'High-Yield Emergency Fund', category: 'savings', amount: 350 },
+        { id: 8, name: 'Index Fund / Retirement ETF', category: 'savings', amount: 300 }
+      ];
+
+      let budgetItems = defaultBudgetItems.map((item) => ({ ...item }));
+      let nextItemId = 9;
+
+      const incomeInput = document.getElementById('monthlyIncomeInput');
+      const expenseListEl = document.getElementById('expenseListContainer');
+      const addExpenseForm = document.getElementById('addExpenseForm');
+
+      function updateBudgetUI() {
+        const income = Math.max(0, Number(incomeInput.value) || 0);
+        const targetNeeds = income * 0.5;
+        const targetWants = income * 0.3;
+        const targetSavings = income * 0.2;
+
+        let sumNeeds = 0;
+        let sumWants = 0;
+        let sumSavings = 0;
+
+        budgetItems.forEach((item) => {
+          if (item.category === 'needs') sumNeeds += item.amount;
+          else if (item.category === 'wants') sumWants += item.amount;
+          else if (item.category === 'savings') sumSavings += item.amount;
+        });
+
+        const totalAllocated = sumNeeds + sumWants + sumSavings;
+        const unallocated = income - totalAllocated;
+
+        // Update numeric labels
+        document.getElementById('needsActual').textContent = fmtCurrency(sumNeeds);
+        document.getElementById('needsTarget').textContent = fmtCurrency(targetNeeds);
+        document.getElementById('wantsActual').textContent = fmtCurrency(sumWants);
+        document.getElementById('wantsTarget').textContent = fmtCurrency(targetWants);
+        document.getElementById('savingsActual').textContent = fmtCurrency(sumSavings);
+        document.getElementById('savingsTarget').textContent = fmtCurrency(targetSavings);
+
+        const unallocEl = document.getElementById('unallocatedLabel');
+        unallocEl.textContent = fmtCurrency(unallocated);
+        unallocEl.className = 'font-mono-num text-lg font-bold ' + (unallocated < 0 ? 'text-rose-600' : 'text-[#064E3B]');
+
+        // Progress bars
+        const needsPct = targetNeeds > 0 ? Math.min(100, (sumNeeds / targetNeeds) * 100) : 0;
+        const wantsPct = targetWants > 0 ? Math.min(100, (sumWants / targetWants) * 100) : 0;
+        const savingsPct = targetSavings > 0 ? Math.min(100, (sumSavings / targetSavings) * 100) : 0;
+
+        const needsBar = document.getElementById('needsBar');
+        needsBar.style.width = needsPct + '%';
+        needsBar.className = 'h-full rounded-full transition-all duration-300 ' + (sumNeeds > targetNeeds ? 'bg-rose-600' : 'bg-[#064E3B]');
+
+        const wantsBar = document.getElementById('wantsBar');
+        wantsBar.style.width = wantsPct + '%';
+        wantsBar.className = 'h-full rounded-full transition-all duration-300 ' + (sumWants > targetWants ? 'bg-rose-600' : 'bg-[#D97706]');
+
+        const savingsBar = document.getElementById('savingsBar');
+        savingsBar.style.width = savingsPct + '%';
+
+        // Bucket feedback text
+        const needsDiff = targetNeeds - sumNeeds;
+        document.getElementById('needsFeedback').textContent =
+          needsDiff >= 0
+            ? `${fmtCurrency(needsDiff)} under your 50% Needs cap`
+            : `${fmtCurrency(Math.abs(needsDiff))} over your 50% Needs cap — look for fixed bill trims`;
+
+        const wantsDiff = targetWants - sumWants;
+        document.getElementById('wantsFeedback').textContent =
+          wantsDiff >= 0
+            ? `${fmtCurrency(wantsDiff)} remaining in your guilt-free Wants budget`
+            : `${fmtCurrency(Math.abs(wantsDiff))} over your 30% Wants budget`;
+
+        const savingsDiff = sumSavings - targetSavings;
+        document.getElementById('savingsFeedback').textContent =
+          savingsDiff >= 0
+            ? `Awesome! ${fmtCurrency(savingsDiff)} above your 20% savings goal`
+            : `${fmtCurrency(Math.abs(savingsDiff))} below your 20% savings target`;
+
+        // Update SVG Donut (circumference = 2 * pi * 46 ≈ 289.03)
+        const C = 289.03;
+        const base = Math.max(income, totalAllocated, 1);
+        const lenNeeds = (sumNeeds / base) * C;
+        const lenWants = (sumWants / base) * C;
+        const lenSavings = (sumSavings / base) * C;
+
+        const donutNeeds = document.getElementById('donutNeeds');
+        const donutWants = document.getElementById('donutWants');
+        const donutSavings = document.getElementById('donutSavings');
+
+        donutNeeds.setAttribute('stroke-dasharray', `${lenNeeds} ${C}`);
+        donutNeeds.setAttribute('stroke-dashoffset', '0');
+
+        donutWants.setAttribute('stroke-dasharray', `${lenWants} ${C}`);
+        donutWants.setAttribute('stroke-dashoffset', `${-lenNeeds}`);
+
+        donutSavings.setAttribute('stroke-dasharray', `${lenSavings} ${C}`);
+        donutSavings.setAttribute('stroke-dashoffset', `${-(lenNeeds + lenWants)}`);
+
+        // Coach Banner
+        const coachBanner = document.getElementById('budgetCoachBanner');
+        const coachText = document.getElementById('budgetCoachText');
+        if (unallocated < 0) {
+          coachBanner.className = 'mt-5 p-4 rounded-xl bg-rose-50 border border-rose-200 text-xs sm:text-sm text-rose-950 flex items-start gap-3';
+          coachText.innerHTML = `<strong>Heads up:</strong> You have allocated <strong>${fmtCurrency(Math.abs(unallocated))}</strong> more than your monthly take-home pay. Trim a "Wants" item first so you don’t rely on credit cards.`;
+        } else if (sumSavings >= targetSavings) {
+          coachBanner.className = 'mt-5 p-4 rounded-xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950 flex items-start gap-3';
+          coachText.innerHTML = `<strong>Strong financial footing:</strong> You’re hitting at least 20% toward savings &amp; investing, with <strong>${fmtCurrency(unallocated)}</strong> left unallocated as extra buffer.`;
+        } else {
+          coachBanner.className = 'mt-5 p-4 rounded-xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-950 flex items-start gap-3';
+          coachText.innerHTML = `<strong>Next smart move:</strong> You have <strong>${fmtCurrency(unallocated)}</strong> unallocated. Shifting <strong>${fmtCurrency(Math.min(unallocated, targetSavings - sumSavings))}</strong> into your Savings category will put you right on track for the 20% benchmark.`;
+        }
+      }
+
+      function renderExpenseList() {
+        if (budgetItems.length === 0) {
+          expenseListEl.innerHTML = `
+            <div class="text-center py-8 px-4 border border-dashed border-stone-300 rounded-xl text-xs text-stone-500">
+              No items logged yet. Add a monthly expense or savings transfer above to see your 50/30/20 breakdown!
+            </div>`;
+          updateBudgetUI();
+          return;
+        }
+
+        const badgeStyles = {
+          needs: { label: 'Needs', cls: 'bg-emerald-50 text-[#064E3B] border-emerald-200' },
+          wants: { label: 'Wants', cls: 'bg-amber-50 text-amber-900 border-amber-200' },
+          savings: { label: 'Savings', cls: 'bg-sky-50 text-sky-800 border-sky-200' }
+        };
+
+        expenseListEl.innerHTML = budgetItems
+          .map((item) => {
+            const badge = badgeStyles[item.category] || badgeStyles.needs;
+            return `
+              <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white border border-stone-200 hover:border-stone-300 transition">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold border shrink-0 ${badge.cls}">${badge.label}</span>
+                  <span class="text-sm font-medium text-stone-900 truncate">${item.name}</span>
+                </div>
+                <div class="flex items-center gap-3 shrink-0">
+                  <span class="font-mono-num text-sm font-bold text-stone-900">${fmtCurrency(item.amount)}</span>
+                  <button
+                    type="button"
+                    data-remove-id="${item.id}"
+                    class="w-7 h-7 rounded-lg text-stone-400 hover:text-rose-600 hover:bg-rose-50 flex items-center justify-center transition cursor-pointer"
+                    aria-label="Remove ${item.name}"
+                    title="Remove item"
+                  >
+                    ✕
+                  </button>
+                </div>
+              </div>`;
+          })
+          .join('');
+
+        updateBudgetUI();
+      }
+
+      expenseListEl.addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-remove-id]');
+        if (!btn) return;
+        const id = Number(btn.getAttribute('data-remove-id'));
+        budgetItems = budgetItems.filter((item) => item.id !== id);
+        renderExpenseList();
+      });
+
+      addExpenseForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nameInput = document.getElementById('expenseNameInput');
+        const catInput = document.getElementById('expenseCategoryInput');
+        const amtInput = document.getElementById('expenseAmountInput');
+
+        const name = nameInput.value.trim();
+        const amount = Math.max(1, Number(amtInput.value) || 0);
+        if (!name || amount <= 0) return;
+
+        budgetItems.unshift({
+          id: nextItemId++,
+          name,
+          category: catInput.value,
+          amount
+        });
+
+        nameInput.value = '';
+        amtInput.value = '';
+        renderExpenseList();
+      });
+
+      incomeInput.addEventListener('input', updateBudgetUI);
+
+      document.querySelectorAll('.income-preset-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const val = Number(btn.getAttribute('data-income'));
+          incomeInput.value = val;
+          document.querySelectorAll('.income-preset-btn').forEach((b) => {
+            b.className = 'income-preset-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-stone-100 hover:bg-emerald-50 hover:text-[#064E3B] border border-stone-200 transition cursor-pointer';
+          });
+          btn.className = 'income-preset-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-emerald-900 text-white border border-emerald-900 transition cursor-pointer';
+          updateBudgetUI();
+        });
+      });
+
+      document.getElementById('resetBudgetItemsBtn').addEventListener('click', () => {
+        budgetItems = defaultBudgetItems.map((item) => ({ ...item }));
+        renderExpenseList();
+        showToast('Sample budget items restored');
+      });
+
+      // ==========================================
+      // 2. COMPOUND INTEREST & SAVINGS VISUALIZER
+      // ==========================================
+      const initialSlider = document.getElementById('initialDepositSlider');
+      const monthlySlider = document.getElementById('monthlyContribSlider');
+      const rateSlider = document.getElementById('annualRateSlider');
+      const yearsSlider = document.getElementById('yearsGrowSlider');
+
+      function updateCompoundSimulator() {
+        const P = Number(initialSlider.value);
+        const PMT = Number(monthlySlider.value);
+        const annualRate = Number(rateSlider.value);
+        const years = Number(yearsSlider.value);
+        const r = annualRate / 100 / 12;
+
+        document.getElementById('initialDepositVal').textContent = fmtCurrency(P);
+        document.getElementById('monthlyContribVal').textContent = `${fmtCurrency(PMT)} / mo`;
+        document.getElementById('annualRateVal').textContent = `${annualRate.toFixed(1)}%`;
+        document.getElementById('yearsGrowVal').textContent = `${years} ${years === 1 ? 'Year' : 'Years'}`;
+
+        document.getElementById('rule72Rate').textContent = `${annualRate.toFixed(1)}%`;
+        document.getElementById('rule72Years').textContent = (72 / Math.max(0.5, annualRate)).toFixed(1);
+
+        // Compute year-by-year points
+        const yearlyData = [];
+        let balance = P;
+        let principal = P;
+
+        for (let y = 1; y <= years; y++) {
+          for (let m = 0; m < 12; m++) {
+            balance = balance * (1 + r) + PMT;
+            principal += PMT;
+          }
+          yearlyData.push({
+            year: y,
+            principal,
+            interest: Math.max(0, balance - principal),
+            total: balance
+          });
+        }
+
+        const finalPoint = yearlyData[yearlyData.length - 1];
+        document.getElementById('futureBalanceOut').textContent = fmtCurrency(finalPoint.total);
+        document.getElementById('totalPrincipalOut').textContent = fmtCurrency(finalPoint.principal);
+        document.getElementById('totalInterestOut').textContent = fmtCurrency(finalPoint.interest);
+
+        const interestShare = finalPoint.total > 0 ? Math.round((finalPoint.interest / finalPoint.total) * 100) : 0;
+        document.getElementById('compoundTakeaway').innerHTML =
+          `By staying consistent for <strong>${years} ${years === 1 ? 'year' : 'years'}</strong>, <strong class="text-[#D97706]">${interestShare}%</strong> (${fmtCurrency(finalPoint.interest)}) of your final balance comes from compound growth—not out of your own pocket.`;
+
+        renderCompoundChart(yearlyData);
+      }
+
+      function renderCompoundChart(data) {
+        const svg = document.getElementById('compoundChartSvg');
+        const W = 600;
+        const H = 230;
+        const padLeft = 56;
+        const padRight = 16;
+        const padTop = 16;
+        const padBottom = 28;
+        const plotW = W - padLeft - padRight;
+        const plotH = H - padTop - padBottom;
+
+        const maxVal = Math.max(...data.map((d) => d.total), 1000);
+        const count = data.length;
+        const stepX = plotW / count;
+        const barW = Math.max(4, Math.min(24, stepX * 0.68));
+
+        let markup = '';
+
+        // Horizontal gridlines (4 ticks)
+        for (let i = 0; i <= 3; i++) {
+          const ratio = i / 3;
+          const y = padTop + plotH - ratio * plotH;
+          const val = maxVal * ratio;
+          const label = val >= 1000000
+            ? '$' + (val / 1000000).toFixed(1) + 'M'
+            : val >= 1000
+              ? '$' + Math.round(val / 1000) + 'k'
+              : '$' + Math.round(val);
+
+          markup += `
+            <line x1="${padLeft}" y1="${y}" x2="${W - padRight}" y2="${y}" stroke="#E4E4E7" stroke-dasharray="3 3" />
+            <text x="${padLeft - 8}" y="${y + 4}" text-anchor="end" font-size="10" fill="#71717A" font-family="JetBrains Mono, monospace">${label}</text>
+          `;
+        }
+
+        // Stacked bars
+        data.forEach((d, idx) => {
+          const x = padLeft + idx * stepX + (stepX - barW) / 2;
+          const totalH = (d.total / maxVal) * plotH;
+          const principalH = (d.principal / maxVal) * plotH;
+          const interestH = Math.max(0, totalH - principalH);
+
+          const yPrincipal = padTop + plotH - principalH;
+          const yInterest = yPrincipal - interestH;
+
+          markup += `
+            <g>
+              <title>Year ${d.year}: Total ${fmtCurrency(d.total)} (Deposits: ${fmtCurrency(d.principal)}, Growth: ${fmtCurrency(d.interest)})</title>
+              <rect x="${x}" y="${yPrincipal}" width="${barW}" height="${principalH}" fill="#064E3B" rx="1.5" />
+              <rect x="${x}" y="${yInterest}" width="${barW}" height="${interestH}" fill="#D97706" rx="1.5" />
+            </g>
+          `;
+
+          // X-axis year labels (show cleanly without crowding)
+          const labelStep = count <= 10 ? 1 : count <= 20 ? 2 : 5;
+          if (d.year === 1 || d.year === count || d.year % labelStep === 0) {
+            markup += `
+              <text x="${x + barW / 2}" y="${H - 8}" text-anchor="middle" font-size="10" fill="#52525B" font-family="JetBrains Mono, monospace">Y${d.year}</text>
+            `;
+          }
+        });
+
+        svg.innerHTML = markup;
+      }
+
+      [initialSlider, monthlySlider, rateSlider, yearsSlider].forEach((slider) => {
+        slider.addEventListener('input', updateCompoundSimulator);
+      });
+
+      document.querySelectorAll('.rate-preset-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const rate = btn.getAttribute('data-rate');
+          rateSlider.value = rate;
+          document.querySelectorAll('.rate-preset-btn').forEach((b) => {
+            b.className = 'rate-preset-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-white hover:bg-emerald-50 border border-stone-300 transition cursor-pointer';
+          });
+          btn.className = 'rate-preset-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#064E3B] text-white border border-[#064E3B] transition cursor-pointer';
+          updateCompoundSimulator();
+        });
+      });
+
+      // ==========================================
+      // 3. BITE-SIZED FINANCIAL LITERACY GUIDES
+      // ==========================================
+      const guidesData = [
+        {
+          id: 'paycheck',
+          tabTitle: '1. Paycheques & Taxes',
+          badge: 'Earning Smart',
+          title: 'Understanding Your Paycheque: Gross vs. Net Pay',
+          summary: 'When you accept a job offer for $50,000 a year, you do not take home $50,000. Knowing how deductions work prevents you from signing a lease or car loan you cannot afford.',
+          ruleOfThumb: 'Never calculate your rent or monthly bills using your Gross Salary. Always build your budget from your actual Net Deposit that lands in your bank account.',
+          mathTitle: 'Real-World Paycheque Breakdown ($4,000/mo Gross)',
+          mathSteps: [
+            'Gross Monthly Pay: $4,000.00 (your headline salary before deductions)',
+            'Federal & Provincial/State Income Tax: -$620.00',
+            'Pension / Social Security & Employment Insurance: -$280.00',
+            'Actual Net Take-Home Pay: $3,100.00 (this is 100% of your 50/30/20 budget)'
+          ],
+          checklist: [
+            'Read every line of your pay stub on your first payday.',
+            'Check if your employer offers a retirement/RRSP/401(k) match—it is an instant 100% return.',
+            'Set up automatic split direct deposit if your payroll allows sending 10–20% straight to savings.'
+          ]
+        },
+        {
+          id: 'emergency',
+          tabTitle: '2. Emergency Funds',
+          badge: 'Financial Shield',
+          title: 'Building a 3–6 Month Emergency Fund',
+          summary: 'Life happens: laptops break, hours get cut, cars need new tires, and medical or dental bills appear out of nowhere. An emergency fund turns a financial crisis into a minor inconvenience.',
+          ruleOfThumb: 'Keep your emergency fund in a separate High-Yield Savings Account (HYSA)—easy to reach in 1–2 days, but separate from your daily debit card so you aren’t tempted to spend it.',
+          mathTitle: 'How to Calculate Your Target Cushion',
+          mathSteps: [
+            'Add up ONLY your essential monthly Needs (Rent + Groceries + Utilities + Minimum Bills) = e.g., $1,800/mo',
+            'Starter Milestone: Save $1,000 first to cover 90% of sudden everyday emergencies.',
+            '3-Month Safety Net: $1,800 × 3 = $5,400 (ideal for steady jobs or dual-income households).',
+            '6-Month Fortress: $1,800 × 6 = $10,800 (ideal for freelancers, commission workers, or single-income earners).'
+          ],
+          checklist: [
+            'Open a zero-fee High-Yield Savings Account earning 4%+ APY.',
+            'Automate a weekly transfer (even $25–$50 every Friday builds $1,300–$2,600 in a year).',
+            'Define what counts as a true emergency (Concert tickets = No; Urgent dental crown = Yes).'
+          ]
+        },
+        {
+          id: 'credit',
+          tabTitle: '3. Credit Cards & Scores',
+          badge: 'Debt Defense',
+          title: 'How Credit Cards & Credit Scores Actually Work',
+          summary: 'Used properly, a credit card builds your credit score for future apartments and mortgages while earning cashback. Used poorly, 21.99% APR interest traps you in debt for years.',
+          ruleOfThumb: 'Treat your credit card like a debit card: never buy anything unless the cash is already sitting in your chequing account, and always pay the Statement Balance in full.',
+          mathTitle: 'The Minimum Payment Trap ($2,000 Balance at 21.99% APR)',
+          mathSteps: [
+            'Suppose you charge $2,000 for a vacation and only pay the 3% minimum monthly payment (~$60).',
+            'Time to pay off that single $2,000 trip: Over 11 years.',
+            'Total interest paid to the bank: ~$2,390 in extra interest—more than the trip itself!',
+            'Solution: Enable Auto-Pay for the Full Statement Balance so you pay $0.00 in interest.'
+          ],
+          checklist: [
+            'Payment History (35% of credit score): Never miss a due date—set up autopay.',
+            'Credit Utilization (30% of credit score): Keep your balance below 30% of your limit (e.g., under $300 on a $1,000 limit).',
+            'Never take a "Cash Advance" on a credit card—interest starts accruing immediately with extra fees.'
+          ]
+        },
+        {
+          id: 'investing',
+          tabTitle: '4. Investing Basics',
+          badge: 'Wealth Building',
+          title: 'Investing 101: Beating Inflation Without Gambling',
+          summary: 'Saving keeps your money safe, but investing makes it grow. Because inflation raises prices by ~2–3% every year, money sitting in a 0.05% checking account loses purchasing power.',
+          ruleOfThumb: 'Don’t try to pick the single "next big stock." Own the whole market through low-cost, broad-market Index Funds or ETFs (like S&P 500 or Total Market funds).',
+          mathTitle: 'The Cost of Waiting 10 Years ($250/mo at 8% Return)',
+          mathSteps: [
+            'Person A starts investing $250/month at age 22 until age 62 (40 years): Contributes $120,000 → Ends with ~$872,000.',
+            'Person B waits 10 years and invests $250/month from age 32 to 62 (30 years): Contributes $90,000 → Ends with ~$372,000.',
+            'Waiting 10 years saved Person B $30,000 in deposits, but cost them $500,000 in lost compound growth!'
+          ],
+          checklist: [
+            'Pay off any high-interest debt (>7% APR) before investing aggressively.',
+            'Use tax-advantaged accounts first (such as TFSA / RRSP in Canada or Roth IRA / 401(k) in the US).',
+            'Check the MER (Management Expense Ratio)—aim for broad index ETFs with fees under 0.25%.'
+          ]
+        },
+        {
+          id: 'habits',
+          tabTitle: '5. Smart Spending Habits',
+          badge: 'Mindful Money',
+          title: 'Beating Impulse Buying & Lifestyle Creep',
+          summary: 'When people get a raise, they often immediately upgrade their car, phone, and takeout habits—staying just as broke on a higher salary. This is called lifestyle creep.',
+          ruleOfThumb: 'Use the 24-Hour Rule for any non-essential purchase over $50, and calculate "Cost-Per-Use" instead of falling for fake "50% Off" sale tags.',
+          mathTitle: 'Cost-Per-Use & The 50/50 Raise Rule',
+          mathSteps: [
+            'A $120 winter jacket worn 100 times costs $1.20 per wear (high value).',
+            'A $60 trendy gadget used twice and forgotten in a drawer costs $30.00 per use (low value).',
+            'The 50/50 Raise Rule: Next time you get a $200/month raise, enjoy $100/month in your Wants budget and automatically route the other $100/month into savings.'
+          ],
+          checklist: [
+            'Delete saved credit card numbers from shopping sites to add 30 seconds of healthy friction.',
+            'Audit recurring subscriptions every 3 months and cancel anything you haven’t used in 30 days.',
+            'Never grocery shop hungry—make a 5-meal list first to cut food waste by 25%+.'
+          ]
+        }
+      ];
+
+      let activeGuideId = guidesData[0].id;
+
+      function renderGuides() {
+        const tabsEl = document.getElementById('guideTabs');
+        const contentEl = document.getElementById('guideContentCard');
+
+        tabsEl.innerHTML = guidesData
+          .map((g) => {
+            const isActive = g.id === activeGuideId;
+            return `
+              <button
+                type="button"
+                role="tab"
+                aria-selected="${isActive}"
+                data-guide-id="${g.id}"
+                class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition cursor-pointer ${
+                  isActive
+                    ? 'bg-[#064E3B] text-white shadow-xs'
+                    : 'bg-stone-100 text-stone-700 hover:bg-stone-200/80'
+                }"
+              >
+                ${g.tabTitle}
+              </button>`;
+          })
+          .join('');
+
+        const guide = guidesData.find((g) => g.id === activeGuideId) || guidesData[0];
+
+        contentEl.innerHTML = `
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
+            <div class="lg:col-span-7 space-y-4">
+              <span class="inline-block px-2.5 py-1 rounded-md bg-emerald-100/80 text-[#064E3B] text-xs font-bold uppercase tracking-wider">
+                ${guide.badge}
+              </span>
+              <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-stone-900 leading-tight">
+                ${guide.title}
+              </h3>
+              <p class="text-sm sm:text-base text-stone-600 leading-relaxed">
+                ${guide.summary}
+              </p>
+
+              <!-- Key Rule of Thumb Callout -->
+              <div class="p-4 rounded-xl bg-amber-50 border-l-4 border-[#D97706] text-xs sm:text-sm text-amber-950">
+                <strong class="block uppercase tracking-wider text-[11px] text-[#D97706] mb-1">Key Rule of Thumb</strong>
+                <p class="leading-relaxed">${guide.ruleOfThumb}</p>
+              </div>
+
+              <!-- Action Checklist -->
+              <div class="pt-2">
+                <h4 class="text-xs font-bold uppercase tracking-wider text-stone-700 mb-2.5">Your Action Checklist</h4>
+                <ul class="space-y-2">
+                  ${guide.checklist
+                    .map(
+                      (item) => `
+                      <li class="flex items-start gap-2.5 text-xs sm:text-sm text-stone-700">
+                        <span class="w-5 h-5 rounded-full bg-emerald-900 text-white text-[11px] flex items-center justify-center shrink-0 mt-0.5">✓</span>
+                        <span>${item}</span>
+                      </li>`
+                    )
+                    .join('')}
+                </ul>
+              </div>
+            </div>
+
+            <!-- Real-World Math Example Panel -->
+            <div class="lg:col-span-5 bg-white border border-stone-200 rounded-2xl p-5 sm:p-6 flex flex-col justify-between">
+              <div>
+                <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#064E3B] pb-3 border-b border-stone-200 mb-4">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="4" y="2" width="16" height="20" rx="2" />
+                    <line x1="8" y1="6" x2="16" y2="6" />
+                    <line x1="8" y1="10" x2="16" y2="10" />
+                    <line x1="8" y1="14" x2="12" y2="14" />
+                  </svg>
+                  <span>${guide.mathTitle}</span>
+                </div>
+                <ol class="space-y-3 text-xs sm:text-sm text-stone-700">
+                  ${guide.mathSteps
+                    .map(
+                      (step, i) => `
+                      <li class="p-3 rounded-xl bg-stone-50 border border-stone-200/80 leading-relaxed">
+                        <span class="font-mono-num font-bold text-[#064E3B] mr-1.5">0${i + 1}.</span>${step}
+                      </li>`
+                    )
+                    .join('')}
+                </ol>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      document.getElementById('guideTabs').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-guide-id]');
+        if (!btn) return;
+        activeGuideId = btn.getAttribute('data-guide-id');
+        renderGuides();
+      });
+
+      // ==========================================
+      // 4. INTERACTIVE FINANCIAL LITERACY QUIZ
+      // ==========================================
+      const quizQuestions = [
+        {
+          question: 'You just landed your first job earning $4,200/month gross, and $3,300/month net after taxes. Which number should you use to plan your 50/30/20 budget?',
+          options: [
+            '$4,200/month, because that is your official salary',
+            '$3,300/month, because you can only spend or save actual take-home pay',
+            'The average of both numbers ($3,750/month)'
+          ],
+          correctIndex: 1,
+          explanation: 'Always budget using Net Pay ($3,300). Taxes and payroll deductions are already gone before the money reaches your bank account.'
+        },
+        {
+          question: 'Where is the smartest place to keep your 3-month Emergency Fund?',
+          options: [
+            'Invested in volatile single stocks so it grows fast',
+            'In your everyday chequing account so it mixes with spending money',
+            'In a separate, zero-fee High-Yield Savings Account (HYSA)'
+          ],
+          correctIndex: 2,
+          explanation: 'An emergency fund needs to be safe from stock market drops and separated from your daily debit card, while still earning 4%+ interest.'
+        },
+        {
+          question: 'You have a credit card with a $2,000 limit and a $1,200 statement balance. What is the best move on your due date?',
+          options: [
+            'Pay the $35 minimum payment to keep extra cash in your wallet',
+            'Pay the full $1,200 statement balance so you pay $0 in interest',
+            'Leave a small $200 balance because carrying debt boosts your credit score'
+          ],
+          correctIndex: 1,
+          explanation: 'Carrying a balance does NOT help your credit score—it only costs you 20%+ APR in interest. Paying the full statement balance builds credit for free.'
+        },
+        {
+          question: 'Under the 50/30/20 budgeting guideline, which category do groceries, rent, and basic utilities belong to?',
+          options: [
+            'Needs (50%)',
+            'Wants (30%)',
+            'Savings & Debt Repayment (20%)'
+          ],
+          correctIndex: 0,
+          explanation: 'Housing, basic groceries, utilities, and essential transportation are core Needs and should ideally fit within 50% of your take-home pay.'
+        },
+        {
+          question: 'According to the Rule of 72, roughly how many years does it take an investment to double if it earns 8% per year?',
+          options: [
+            '4.5 years',
+            '9 years',
+            '18 years'
+          ],
+          correctIndex: 1,
+          explanation: '72 ÷ 8 = 9 years. That means $5,000 invested at age 20 can double to $10,000 by 29, $20,000 by 38, and $40,000 by 47 without adding another dime.'
+        },
+        {
+          question: 'You get a $300/month raise at work. How do you avoid "lifestyle creep"?',
+          options: [
+            'Immediately finance a more expensive car with a $300 monthly payment',
+            'Use the 50/50 rule: route $150 automatically into savings/investing and enjoy $150 guilt-free',
+            'Spend the entire raise on upgraded subscriptions and takeout'
+          ],
+          correctIndex: 1,
+          explanation: 'Splitting raises 50/50 lets you enjoy a higher standard of living today while accelerating your wealth and savings rate at the same time.'
+        }
+      ];
+
+      let currentQIndex = 0;
+      let quizScore = 0;
+      let selectedOptionIndex = null;
+
+      function renderQuiz() {
+        const bodyEl = document.getElementById('quizBody');
+        const progressLabel = document.getElementById('quizProgressLabel');
+        const scoreLabel = document.getElementById('quizScoreLabel');
+        const progressBar = document.getElementById('quizProgressBar');
+
+        scoreLabel.textContent = `Score: ${quizScore} / ${quizQuestions.length}`;
+
+        // Final Summary Screen
+        if (currentQIndex >= quizQuestions.length) {
+          progressLabel.textContent = 'Completed';
+          progressBar.style.width = '100%';
+
+          let badgeTitle = 'Money Apprentice';
+          let badgeMsg = 'You have a solid foundation—review the Money Playbooks above and re-test anytime!';
+          if (quizScore >= 5) {
+            badgeTitle = 'Financial Strategist';
+            badgeMsg = 'Outstanding! You understand how to protect your cash flow, avoid high-interest debt, and harness compound growth.';
+          } else if (quizScore >= 3) {
+            badgeTitle = 'Smart Planner';
+            badgeMsg = 'Great work! You already know key budgeting and credit fundamentals.';
+          }
+
+          bodyEl.innerHTML = `
+            <div class="text-center py-6 space-y-4">
+              <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-emerald-100 text-[#064E3B] font-mono-num text-2xl font-bold">
+                ${quizScore}/${quizQuestions.length}
+              </div>
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-[#D97706]">Your Readiness Rank</span>
+                <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-[#064E3B] mt-1">${badgeTitle}</h3>
+                <p class="text-sm text-stone-600 max-w-lg mx-auto mt-2 leading-relaxed">${badgeMsg}</p>
+              </div>
+              <div class="pt-3">
+                <button
+                  id="restartQuizBtn"
+                  type="button"
+                  class="px-5 py-2.5 rounded-xl bg-[#064E3B] hover:bg-emerald-800 text-white text-sm font-semibold transition cursor-pointer"
+                >
+                  Retake Quiz
+                </button>
+              </div>
+            </div>
+          `;
+
+          document.getElementById('restartQuizBtn').addEventListener('click', () => {
+            currentQIndex = 0;
+            quizScore = 0;
+            selectedOptionIndex = null;
+            renderQuiz();
+          });
+          return;
+        }
+
+        const q = quizQuestions[currentQIndex];
+        progressLabel.textContent = `Question ${currentQIndex + 1} of ${quizQuestions.length}`;
+        progressBar.style.width = `${((currentQIndex + 1) / quizQuestions.length) * 100}%`;
+
+        const answered = selectedOptionIndex !== null;
+
+        bodyEl.innerHTML = `
+          <div class="space-y-4">
+            <h3 class="text-base sm:text-lg font-bold text-stone-900 leading-snug">
+              ${q.question}
+            </h3>
+
+            <div class="space-y-2.5">
+              ${q.options
+                .map((opt, idx) => {
+                  let btnStyle = 'bg-stone-50 hover:bg-emerald-50/70 border-stone-200 text-stone-800';
+                  let marker = String.fromCharCode(65 + idx);
+
+                  if (answered) {
+                    if (idx === q.correctIndex) {
+                      btnStyle = 'bg-emerald-50 border-emerald-600 text-emerald-950 font-semibold';
+                      marker = '✓';
+                    } else if (idx === selectedOptionIndex) {
+                      btnStyle = 'bg-rose-50 border-rose-500 text-rose-950';
+                      marker = '✕';
+                    } else {
+                      btnStyle = 'bg-stone-50 border-stone-200 text-stone-400 opacity-75';
+                    }
+                  }
+
+                  return `
+                    <button
+                      type="button"
+                      data-option-idx="${idx}"
+                      ${answered ? 'disabled' : ''}
+                      class="w-full text-left p-4 rounded-xl border text-xs sm:text-sm flex items-start gap-3 transition ${btnStyle} ${answered ? 'cursor-default' : 'cursor-pointer'}"
+                    >
+                      <span class="w-6 h-6 rounded-lg bg-white border border-current/20 font-mono-num text-xs font-bold flex items-center justify-center shrink-0">
+                        ${marker}
+                      </span>
+                      <span class="pt-0.5 leading-relaxed">${opt}</span>
+                    </button>`;
+                })
+                .join('')}
+            </div>
+
+            ${
+              answered
+                ? `
+                <div class="p-4 rounded-xl ${selectedOptionIndex === q.correctIndex ? 'bg-emerald-50 border border-emerald-200 text-emerald-950' : 'bg-amber-50 border border-amber-200 text-amber-950'} text-xs sm:text-sm leading-relaxed">
+                  <strong>${selectedOptionIndex === q.correctIndex ? 'Correct!' : 'Good try — here is why:'}</strong> ${q.explanation}
+                </div>
+                <div class="flex justify-end pt-2">
+                  <button
+                    id="nextQuestionBtn"
+                    type="button"
+                    class="px-5 py-2.5 rounded-xl bg-[#064E3B] hover:bg-emerald-800 text-white text-xs sm:text-sm font-semibold transition cursor-pointer"
+                  >
+                    ${currentQIndex === quizQuestions.length - 1 ? 'See My Final Score →' : 'Next Question →'}
+                  </button>
+                </div>`
+                : ''
+            }
+          </div>
+        `;
+
+        if (!answered) {
+          bodyEl.querySelectorAll('[data-option-idx]').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              selectedOptionIndex = Number(btn.getAttribute('data-option-idx'));
+              if (selectedOptionIndex === q.correctIndex) {
+                quizScore += 1;
+              }
+              renderQuiz();
+            });
+          });
+        } else {
+          document.getElementById('nextQuestionBtn').addEventListener('click', () => {
+            currentQIndex += 1;
+            selectedOptionIndex = null;
+            renderQuiz();
+          });
+        }
+      }
+
+      // ==========================================
+      // 5. STANDALONE HTML FILE EXPORT
+      // ==========================================
+      document.getElementById('downloadHtmlBtn').addEventListener('click', () => {
+        try {
+          const fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+          const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
+          const url = URL.createObjectURL(blob);
+          const link = document.createElement('a');
+          link.href = url;
+          link.download = 'smartcents-financial-literacy.html';
+          document.body.appendChild(link);
+          link.click();
+          document.body.removeChild(link);
+          setTimeout(() => URL.revokeObjectURL(url), 1000);
+          showToast('Downloaded smartcents-financial-literacy.html');
+        } catch (_err) {
+          showToast('Use your browser Save Page As (Ctrl/Cmd + S) to export.');
+        }
+      });
+
+      // Initialize all interactive modules on load
+      renderExpenseList();
+      updateCompoundSimulator();
+      renderGuides();
+      renderQuiz();
+    })();
+  </script>
+
+</body></html>
